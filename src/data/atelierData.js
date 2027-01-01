@@ -15,7 +15,7 @@ export const SERVICES = [
   {
     id: 'bridal',
     number: '01',
-    subtitle: 'DOUYIN BRIDAL',
+    subtitle: 'BRIDAL MAKEUP',
     title: 'Cô Dâu Lễ Cưới & Gia Tiên',
     priceFrom: 'Từ 1.500.000đ',
     duration: '2.5 – 3 giờ',
@@ -51,7 +51,7 @@ export const PORTFOLIO_ITEMS = [
   {
     id: 'p1',
     title: 'Nhẹ Nhàng Nhưng Không Tầm Thường',
-    category: 'Cô dâu Douyin',
+    category: 'Cô dâu',
     look: 'Nền sứ căng bóng • Má hồng dâu ngang mũi • Voan & ngọc trai',
     image: '/images/hero-douyin-bridal.png',
     year: '2026',
@@ -59,8 +59,8 @@ export const PORTFOLIO_ITEMS = [
   {
     id: 'p2',
     title: 'Nàng Công Chúa Corset Ren',
-    category: 'Cô dâu Douyin',
-    look: 'Douyin Princess Glam • Mi búp bê • Môi hồng berry căng mọng',
+    category: 'Cô dâu',
+    look: 'Tone công chúa ngọt ngào • Mi búp bê • Môi hồng berry căng mọng',
     image: '/images/style-princess-corset.png',
     year: '2026',
   },
@@ -75,7 +75,7 @@ export const PORTFOLIO_ITEMS = [
   {
     id: 'p4',
     title: 'Hồng Nhan Cổ Trang',
-    category: 'Cổ trang & Kimono',
+    category: 'Cổ trang & Concept',
     look: 'Tóc bới cài trâm ngọc • Eyeliner sắc mảnh • Môi đỏ đào ngọt',
     image: '/images/style-cotrang.png',
     year: '2026',
@@ -83,7 +83,7 @@ export const PORTFOLIO_ITEMS = [
   {
     id: 'p5',
     title: 'Cô Dâu Ngọt Ngào',
-    category: 'Cô dâu Douyin',
+    category: 'Cô dâu',
     look: 'Bộ ảnh 4 góc • Voan cưới trắng & ngọc trai thanh khiết',
     image: '/images/style-bridal-collage.png',
     year: '2026',
@@ -148,7 +148,7 @@ export const PROCESS_STEPS = [
   {
     step: '01',
     title: 'Chọn Tone',
-    desc: 'Trao đổi concept: Douyin ngọt ngào, cổ điển hay cổ trang.',
+    desc: 'Trao đổi concept: ngọt ngào trong trẻo, cổ điển hay cổ trang.',
   },
   {
     step: '02',
@@ -173,7 +173,7 @@ export const TESTIMONIALS = [
     quote:
       'Đúng chuẩn nhẹ nhàng nhưng không tầm thường! Lớp nền trắng mịn, má ửng hồng dâu cực kỳ xinh mà nhìn ngoài đời vẫn tự nhiên.',
     author: 'Ngọc Hân',
-    role: 'Cô dâu • Tone Douyin Princess',
+    role: 'Cô dâu • Tone Trong Trẻo',
     service: 'Princess Bridal',
   },
   {

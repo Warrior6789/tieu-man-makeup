@@ -6,7 +6,7 @@ const PILLARS = [
   {
     icon: Sparkles,
     title: 'Nền sứ căng mướt',
-    desc: 'Trong trẻo chuẩn Douyin, bền đẹp suốt ngày dài.',
+    desc: 'Trong trẻo tự nhiên, bền đẹp suốt ngày dài.',
   },
   {
     icon: Heart,

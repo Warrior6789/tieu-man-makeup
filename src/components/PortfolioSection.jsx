@@ -4,7 +4,7 @@ import { PORTFOLIO_ITEMS } from '../data/atelierData'
 import { Reveal, ImageReveal } from './ArtisticMotion'
 import { Tilt3D } from './Motion3D'
 
-const CATEGORIES = ['Tất cả', 'Cô dâu Douyin', 'Cổ điển & Tiệc', 'Cổ trang & Kimono']
+const CATEGORIES = ['Tất cả', 'Cô dâu', 'Cổ điển & Tiệc', 'Cổ trang & Concept']
 
 export default function PortfolioSection() {
   const [activeCategory, setActiveCategory] = useState('Tất cả')

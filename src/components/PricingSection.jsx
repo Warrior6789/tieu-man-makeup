@@ -18,7 +18,7 @@ export default function PricingSection() {
               Tiểu Mẫn Makeup • Minh bạch
             </p>
             <h2 className="mt-3 font-editorial text-4xl font-light text-[#231C1E] sm:text-5xl">
-              Bảng giá <span className="italic text-[#A46B76]">tiệc cưới</span>
+              Bảng giá <span className="italic text-[#A46B76]">dịch vụ</span>
             </h2>
           </div>
         </Reveal>
@@ -105,6 +105,14 @@ export default function PricingSection() {
                       </div>
                     </div>
                   ))}
+                  <div className="grid grid-cols-12 items-center gap-2 py-4 transition-colors hover:bg-[#F7EBEE]/45 -mx-3 px-3 rounded-2xl">
+                    <div className="col-span-7 font-editorial text-xl font-medium text-[#231C1E] sm:col-span-8 sm:text-2xl">
+                      Dự tiệc • Chụp ảnh • Concept (Cổ trang / Kimono)
+                    </div>
+                    <div className="col-span-5 text-right text-xs font-medium tracking-[0.12em] text-[#9A636E] uppercase sm:col-span-4">
+                      Liên hệ báo giá
+                    </div>
+                  </div>
                 </div>
               </div>
 

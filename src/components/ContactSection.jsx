@@ -55,7 +55,7 @@ export default function ContactSection() {
               <span className="shimmer-gold italic">Tiểu Mẫn Makeup</span>
             </h2>
             <p className="mx-auto mt-4 max-w-md text-sm font-light text-white/65">
-              Xem thêm các mẫu cô dâu Douyin, cổ điển kiêu sa và nhắn tin trực tiếp qua TikTok khi
+              Xem thêm các mẫu cô dâu, cổ điển kiêu sa và nhắn tin trực tiếp qua TikTok khi
               bạn cần makeup tận nơi.
             </p>
           </div>

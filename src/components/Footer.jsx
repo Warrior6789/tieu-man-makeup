@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="text-center sm:text-left">
           <p className="font-editorial text-xl tracking-[0.24em]">TIỂU MẪN</p>
           <p className="mt-1 text-[10px] tracking-[0.32em] text-[#DDAEB7] uppercase">
-            Makeup • Douyin Bridal &amp; Concept
+            Makeup • Bridal, Party &amp; Concept
           </p>
         </div>
 

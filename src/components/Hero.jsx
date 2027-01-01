@@ -44,8 +44,8 @@ export default function Hero() {
             </h1>
 
             <p className="animate-hero-3 mt-6 max-w-md text-sm leading-7 font-light text-[#736469] sm:text-base">
-              Phong cách trang điểm ngọt ngào, nền sứ trong veo chuẩn Douyin — nhận makeup tận nơi
-              cho cô dâu công chúa, dự tiệc cổ điển và concept Cổ trang.
+              Phong cách trang điểm ngọt ngào, nền sứ trong veo — nhận makeup tận nơi cho cô dâu,
+              dự tiệc cổ điển và concept Cổ trang.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -125,7 +125,7 @@ export default function Hero() {
                 >
                   <ImageReveal
                     src="/images/hero-douyin-bridal.png"
-                    alt="Tiểu Mẫn Makeup — Phong cách Cô Dâu Công Chúa Douyin trong suốt"
+                    alt="Tiểu Mẫn Makeup — Phong cách trang điểm Cô Dâu trong suốt ngọt ngào"
                     className="aspect-[4/5]"
                     imgClassName="hover:scale-105"
                   >
