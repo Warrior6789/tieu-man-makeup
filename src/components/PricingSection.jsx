@@ -108,15 +108,16 @@ export default function PricingSection() {
                 </div>
               </div>
 
-              {/* Travel Surcharge Note */}
-              <div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#EDDDE2] pt-6">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#B9838E]/35 bg-[#F7EBEE]/80 px-4 py-2 text-xs font-medium tracking-[0.12em] text-[#9A636E] uppercase">
-                  <MapPin className="h-3.5 w-3.5 text-[#B9838E]" />
-                  <span>Note: Phụ thu 200K (&gt;20km)</span>
+              {/* Travel & Province Surcharge Notes */}
+              <div className="mt-7 flex flex-col gap-3 border-t border-[#EDDDE2] pt-6 sm:flex-row sm:items-center sm:justify-between">
+                <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#B9838E]/35 bg-[#F7EBEE]/80 px-4 py-2 text-xs font-medium tracking-[0.1em] text-[#9A636E] uppercase">
+                  <MapPin className="h-3.5 w-3.5 shrink-0 text-[#B9838E]" />
+                  <span>Phụ thu 200K (&gt;20km trong tỉnh)</span>
                 </div>
 
                 <p className="text-xs font-light text-[#736469]">
-                  Đã bao gồm làm tóc &amp; phụ kiện cơ bản
+                  Giá trên áp dụng trong tỉnh Đồng Nai •{' '}
+                  <span className="font-medium text-[#231C1E]">Đi tỉnh báo giá riêng</span>
                 </p>
               </div>
             </div>
