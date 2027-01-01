@@ -1,4 +1,5 @@
-import { Sparkles, MapPin } from 'lucide-react'
+import { useState } from 'react'
+import { Sparkles, MapPin, HeartHandshake, Check, Home, Store } from 'lucide-react'
 import {
   WEDDING_PRICING_MAIN,
   WEDDING_PRICING_TAKECARE,
@@ -8,128 +9,276 @@ import { Reveal } from './ArtisticMotion'
 import { Tilt3D } from './Motion3D'
 
 export default function PricingSection() {
+  const [locationMode, setLocationMode] = useState('atHome') // 'inStudio' | 'atHome'
+
   return (
-    <section id="pricing" className="bg-[#F7EBEE]/60 py-24 lg:py-32">
-      <div className="mx-auto max-w-4xl px-6 lg:px-10">
-        {/* Header */}
+    <section
+      id="pricing"
+      className="relative overflow-hidden bg-[#F7EBEE]/65 py-24 lg:py-32"
+    >
+      {/* Subtle ambient rose glow */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-24 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#DDAEB7]/25 blur-3xl"
+      />
+
+      <div className="relative mx-auto max-w-6xl px-6 lg:px-10">
+        {/* Header + Interactive Location Switcher */}
         <Reveal>
-          <div className="mx-auto max-w-xl text-center">
+          <div className="flex flex-col items-center text-center">
             <p className="text-[11px] font-medium tracking-[0.3em] text-[#B9838E] uppercase">
               Tiểu Mẫn Makeup • Minh bạch
             </p>
             <h2 className="mt-3 font-editorial text-4xl font-light text-[#231C1E] sm:text-5xl">
               Bảng giá <span className="italic text-[#A46B76]">dịch vụ</span>
             </h2>
+
+            {/* Smooth Pill Switcher: Tại tiệm vs Tại nhà (<20km) */}
+            <div className="mt-8 inline-flex items-center rounded-full border border-[#E5CFD6] bg-[#FDF9FA] p-1.5 shadow-[0_8px_24px_rgba(33,26,29,0.06)]">
+              <button
+                type="button"
+                onClick={() => setLocationMode('inStudio')}
+                className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-medium tracking-[0.12em] uppercase transition-all duration-300 cursor-pointer ${
+                  locationMode === 'inStudio'
+                    ? 'bg-[#211A1D] text-[#FDF9FA] shadow-sm'
+                    : 'text-[#736469] hover:text-[#231C1E]'
+                }`}
+              >
+                <Store className="h-3.5 w-3.5" />
+                <span>Tại tiệm</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setLocationMode('atHome')}
+                className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-medium tracking-[0.12em] uppercase transition-all duration-300 cursor-pointer ${
+                  locationMode === 'atHome'
+                    ? 'bg-[#211A1D] text-[#FDF9FA] shadow-sm'
+                    : 'text-[#736469] hover:text-[#231C1E]'
+                }`}
+              >
+                <Home className="h-3.5 w-3.5" />
+                <span>Tại nhà (&lt;20km)</span>
+              </button>
+            </div>
           </div>
         </Reveal>
 
-        {/* Sculpted 3D Editorial Rate Card */}
-        <Reveal delay={120}>
-          <Tilt3D
-            maxTilt={4}
-            scale={1.01}
-            glareColor="rgba(255, 240, 244, 0.35)"
-            className="mt-12 rounded-[32px]"
-          >
-            <div className="overflow-hidden rounded-[32px] border border-[#E5CFD6] bg-[#FDF9FA] p-6 shadow-[0_26px_64px_rgba(33,26,29,0.09)] sm:p-10 lg:p-12">
-              {/* Column Headers */}
-              <div className="grid grid-cols-12 items-end gap-2 border-b border-[#B9838E]/40 pb-4 text-[11px] font-medium tracking-[0.16em] text-[#9A636E] uppercase">
-                <div className="col-span-6 sm:col-span-6">Hạng mục dịch vụ</div>
-                <div className="col-span-3 text-right sm:col-span-3">Tại tiệm</div>
-                <div className="col-span-3 text-right sm:col-span-3">Tại nhà (&lt;20km)</div>
-              </div>
+        {/* Asymmetric 7 / 5 Luxury Couture Bento Layout */}
+        <div className="mt-12 grid items-stretch gap-7 lg:grid-cols-12">
+          {/* LEFT (7 cols): Main Bridal Couture Menu */}
+          <Reveal delay={100} className="lg:col-span-7 flex">
+            <Tilt3D
+              maxTilt={4}
+              scale={1.008}
+              glareColor="rgba(255, 240, 244, 0.35)"
+              className="flex w-full rounded-[32px]"
+            >
+              <div className="relative flex w-full flex-col justify-between overflow-hidden rounded-[32px] border border-[#E5CFD6] bg-[#FDF9FA] p-7 shadow-[0_24px_60px_rgba(33,26,29,0.08)] sm:p-10">
+                {/* Inner subtle couture frame line */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-3 rounded-[24px] border border-[#B9838E]/15"
+                />
 
-              {/* Main Bridal Rows */}
-              <div className="divide-y divide-[#EDDDE2]">
-                {WEDDING_PRICING_MAIN.map((item) => (
-                  <div
-                    key={item.name}
-                    className="group grid grid-cols-12 items-center gap-2 py-5 transition-colors hover:bg-[#F7EBEE]/45 -mx-3 px-3 rounded-2xl"
-                  >
-                    <div className="col-span-6 flex items-center gap-2.5 sm:col-span-6">
-                      <span className="font-editorial text-xl font-medium text-[#231C1E] sm:text-2xl">
-                        {item.name}
-                      </span>
-                      {item.highlight && (
-                        <span className="hidden items-center gap-1 rounded-full bg-[#B9838E]/15 px-2.5 py-0.5 text-[9px] font-medium tracking-[0.14em] text-[#9A636E] uppercase sm:inline-flex">
-                          <Sparkles className="h-2.5 w-2.5" />
-                          Phổ biến
-                        </span>
-                      )}
+                <div className="relative">
+                  <div className="flex items-center justify-between border-b border-[#EDDDE2] pb-5">
+                    <div>
+                      <p className="text-[10px] font-medium tracking-[0.26em] text-[#B9838E] uppercase">
+                        01 • Bridal Menu
+                      </p>
+                      <h3 className="mt-1 font-editorial text-3xl font-light text-[#231C1E]">
+                        Trang điểm Cô dâu
+                      </h3>
                     </div>
-                    <div className="col-span-3 text-right text-sm font-medium text-[#231C1E]/80 sm:text-base">
-                      {item.inStudio}
-                    </div>
-                    <div className="col-span-3 text-right text-sm font-semibold text-[#A46B76] sm:text-base">
-                      {item.atHome}
-                    </div>
+                    <span className="rounded-full bg-[#F7EBEE] px-3.5 py-1.5 text-[10px] font-medium tracking-[0.16em] text-[#9A636E] uppercase">
+                      {locationMode === 'atHome' ? 'Tại nhà (<20km)' : 'Tại tiệm'}
+                    </span>
                   </div>
-                ))}
-              </div>
 
-              {/* Highlighted Takecare Bar */}
-              <div className="mt-4 flex flex-col justify-between gap-2 rounded-2xl bg-[#211A1D] px-6 py-5 text-[#FDF9FA] sm:flex-row sm:items-center">
-                <div>
-                  <p className="font-editorial text-2xl font-light tracking-wide text-[#FDF9FA]">
+                  {/* Editorial Numbered Rows with Dotted Leader */}
+                  <div className="mt-6 space-y-2">
+                    {WEDDING_PRICING_MAIN.map((item, idx) => {
+                      const activePrice =
+                        locationMode === 'atHome' ? item.atHome : item.inStudio
+                      const otherLabel =
+                        locationMode === 'atHome'
+                          ? `Tại tiệm: ${item.inStudio}`
+                          : `Tại nhà: ${item.atHome}`
+
+                      return (
+                        <div
+                          key={item.name}
+                          className={`group rounded-2xl px-4 py-4 transition-all duration-300 ${
+                            item.highlight
+                              ? 'bg-[#F7EBEE]/75 ring-1 ring-[#B9838E]/25'
+                              : 'hover:bg-[#F7EBEE]/45'
+                          }`}
+                        >
+                          <div className="flex items-baseline gap-3">
+                            <span className="font-editorial text-sm font-medium text-[#B9838E]">
+                              0{idx + 1}
+                            </span>
+
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span className="font-editorial text-xl font-medium text-[#231C1E] sm:text-2xl">
+                                {item.name}
+                              </span>
+                              {item.highlight && (
+                                <span className="inline-flex items-center gap-1 rounded-full bg-[#211A1D] px-2.5 py-0.5 text-[9px] font-medium tracking-[0.14em] text-[#DDAEB7] uppercase">
+                                  <Sparkles className="h-2.5 w-2.5" />
+                                  Phổ biến
+                                </span>
+                              )}
+                            </div>
+
+                            {/* Delicate dotted editorial leader */}
+                            <div className="hidden flex-1 border-b border-dotted border-[#D8BEC6] sm:block" />
+
+                            <div className="ml-auto text-right">
+                              <p className="font-editorial text-2xl font-semibold text-[#A46B76] sm:text-[26px]">
+                                {activePrice}
+                              </p>
+                            </div>
+                          </div>
+
+                          <div className="mt-1 flex items-center justify-between pl-7 text-[11px] font-light text-[#736469]">
+                            <span>Kèm làm tóc &amp; phụ kiện cô dâu</span>
+                            <span className="text-[#736469]/80">{otherLabel}</span>
+                          </div>
+                        </div>
+                      )
+                    })}
+                  </div>
+                </div>
+
+                {/* Included highlights */}
+                <div className="relative mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#EDDDE2] pt-5 text-xs font-light text-[#736469]">
+                  <span className="inline-flex items-center gap-1.5">
+                    <Check className="h-3.5 w-3.5 text-[#B9838E]" />
+                    100% mỹ phẩm High-End
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <Check className="h-3.5 w-3.5 text-[#B9838E]" />
+                    Làm tóc &amp; cài voan
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <Check className="h-3.5 w-3.5 text-[#B9838E]" />
+                    Hỗ trợ sáng sớm
+                  </span>
+                </div>
+              </div>
+            </Tilt3D>
+          </Reveal>
+
+          {/* RIGHT (5 cols): Velvet Takecare Spotlight + Add-ons Card */}
+          <div className="flex flex-col gap-7 lg:col-span-5">
+            {/* Velvet Obsidian Takecare Card */}
+            <Reveal delay={180}>
+              <Tilt3D
+                maxTilt={6}
+                scale={1.015}
+                glareColor="rgba(221, 174, 183, 0.22)"
+                className="rounded-[32px]"
+              >
+                <div className="relative overflow-hidden rounded-[32px] border border-[#B9838E]/40 bg-[#211A1D] p-8 text-[#FDF9FA] shadow-[0_26px_64px_rgba(33,26,29,0.2)]">
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute -top-12 -right-12 h-40 w-40 rounded-full bg-[#B9838E]/20 blur-2xl"
+                  />
+
+                  <div className="relative flex items-center justify-between">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#DDAEB7]/35 bg-white/5 px-3 py-1 text-[10px] font-medium tracking-[0.22em] text-[#DDAEB7] uppercase">
+                      <HeartHandshake className="h-3 w-3" />
+                      Chăm sóc riêng
+                    </span>
+                    <span className="font-editorial text-lg italic text-[#DDAEB7]">✦</span>
+                  </div>
+
+                  <h3 className="relative mt-5 font-editorial text-3xl font-light text-[#FDF9FA]">
                     {WEDDING_PRICING_TAKECARE.name}
-                  </p>
-                  <p className="mt-0.5 text-xs font-light text-white/65">
+                  </h3>
+
+                  <p className="relative mt-2 text-xs leading-6 font-light text-white/70">
                     {WEDDING_PRICING_TAKECARE.desc}
                   </p>
+
+                  <div className="relative mt-6 flex items-baseline justify-between border-t border-white/10 pt-5">
+                    <span className="text-[11px] tracking-[0.18em] text-white/55 uppercase">
+                      Trọn gói theo tiệc
+                    </span>
+                    <span className="font-editorial text-3xl font-medium text-[#DDAEB7] sm:text-4xl">
+                      {WEDDING_PRICING_TAKECARE.price}
+                    </span>
+                  </div>
                 </div>
-                <span className="font-editorial text-2xl font-medium text-[#DDAEB7] sm:text-3xl whitespace-nowrap">
-                  {WEDDING_PRICING_TAKECARE.price}
-                </span>
-              </div>
+              </Tilt3D>
+            </Reveal>
 
-              {/* Add-on Services */}
-              <div className="mt-8">
-                <p className="border-b border-[#B9838E]/35 pb-2.5 text-[11px] font-medium tracking-[0.24em] text-[#9A636E] uppercase">
-                  Dịch vụ bổ sung
-                </p>
+            {/* Soft Add-ons & Concept Card */}
+            <Reveal delay={240} className="flex-1 flex">
+              <Tilt3D
+                maxTilt={5}
+                scale={1.012}
+                glareColor="rgba(255, 240, 244, 0.35)"
+                className="flex w-full rounded-[32px]"
+              >
+                <div className="flex w-full flex-col justify-between rounded-[32px] border border-[#E5CFD6] bg-[#FDF9FA] p-8 shadow-[0_18px_46px_rgba(33,26,29,0.06)]">
+                  <div>
+                    <p className="text-[10px] font-medium tracking-[0.26em] text-[#B9838E] uppercase">
+                      02 • Dịch vụ bổ sung &amp; Khác
+                    </p>
 
-                <div className="divide-y divide-[#EDDDE2]">
-                  {WEDDING_PRICING_ADDONS.map((addon) => (
-                    <div
-                      key={addon.name}
-                      className="grid grid-cols-12 items-center gap-2 py-4 transition-colors hover:bg-[#F7EBEE]/45 -mx-3 px-3 rounded-2xl"
-                    >
-                      <div className="col-span-6 font-editorial text-xl font-medium text-[#231C1E] sm:col-span-6 sm:text-2xl">
-                        {addon.name}
+                    <div className="mt-5 divide-y divide-[#EDDDE2]">
+                      {WEDDING_PRICING_ADDONS.map((addon) => (
+                        <div
+                          key={addon.name}
+                          className="flex items-baseline justify-between gap-3 py-4 first:pt-1"
+                        >
+                          <span className="font-editorial text-xl font-medium text-[#231C1E]">
+                            {addon.name}
+                          </span>
+                          <span className="font-editorial text-2xl font-medium text-[#A46B76] whitespace-nowrap">
+                            {addon.inStudio}
+                          </span>
+                        </div>
+                      ))}
+
+                      <div className="flex items-center justify-between gap-3 pt-4">
+                        <div>
+                          <p className="font-editorial text-xl font-medium text-[#231C1E]">
+                            Dự tiệc • Chụp ảnh • Concept
+                          </p>
+                          <p className="mt-0.5 text-[11px] font-light text-[#736469]">
+                            Cổ trang, Kimono, sinh nhật &amp; sự kiện
+                          </p>
+                        </div>
+                        <span className="rounded-full border border-[#B9838E]/40 bg-[#F7EBEE] px-3.5 py-1.5 text-[10px] font-medium tracking-[0.14em] text-[#9A636E] uppercase whitespace-nowrap">
+                          Báo giá riêng
+                        </span>
                       </div>
-                      <div className="col-span-3 text-right text-sm font-medium text-[#231C1E]/80 sm:text-base">
-                        {addon.inStudio}
-                      </div>
-                      <div className="col-span-3 text-right text-sm font-semibold text-[#A46B76] sm:text-base">
-                        {addon.atHome}
-                      </div>
-                    </div>
-                  ))}
-                  <div className="grid grid-cols-12 items-center gap-2 py-4 transition-colors hover:bg-[#F7EBEE]/45 -mx-3 px-3 rounded-2xl">
-                    <div className="col-span-7 font-editorial text-xl font-medium text-[#231C1E] sm:col-span-8 sm:text-2xl">
-                      Dự tiệc • Chụp ảnh • Concept (Cổ trang / Kimono)
-                    </div>
-                    <div className="col-span-5 text-right text-xs font-medium tracking-[0.12em] text-[#9A636E] uppercase sm:col-span-4">
-                      Liên hệ báo giá
                     </div>
                   </div>
                 </div>
-              </div>
+              </Tilt3D>
+            </Reveal>
+          </div>
+        </div>
 
-              {/* Travel & Province Surcharge Notes */}
-              <div className="mt-7 flex flex-col gap-3 border-t border-[#EDDDE2] pt-6 sm:flex-row sm:items-center sm:justify-between">
-                <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#B9838E]/35 bg-[#F7EBEE]/80 px-4 py-2 text-xs font-medium tracking-[0.1em] text-[#9A636E] uppercase">
-                  <MapPin className="h-3.5 w-3.5 shrink-0 text-[#B9838E]" />
-                  <span>Phụ thu 200K (&gt;20km trong tỉnh)</span>
-                </div>
-
-                <p className="text-xs font-light text-[#736469]">
-                  Giá trên áp dụng trong tỉnh Đồng Nai •{' '}
-                  <span className="font-medium text-[#231C1E]">Đi tỉnh báo giá riêng</span>
-                </p>
-              </div>
+        {/* Sleek Travel & Province Policy Strip */}
+        <Reveal delay={280}>
+          <div className="mt-8 flex flex-col items-center justify-between gap-3 rounded-3xl border border-[#E5CFD6] bg-[#FDF9FA]/90 px-6 py-4 text-center backdrop-blur-sm sm:flex-row sm:text-left">
+            <div className="inline-flex items-center gap-2.5 text-xs font-medium tracking-[0.12em] text-[#9A636E] uppercase">
+              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#F7EBEE] text-[#B9838E]">
+                <MapPin className="h-3.5 w-3.5" />
+              </span>
+              <span>Phụ thu 200K (&gt;20km trong tỉnh Đồng Nai)</span>
             </div>
-          </Tilt3D>
+
+            <p className="text-xs font-light text-[#736469]">
+              Bảng giá áp dụng trong tỉnh Đồng Nai •{' '}
+              <span className="font-medium text-[#231C1E]">Đi tỉnh khác liên hệ báo giá riêng</span>
+            </p>
+          </div>
         </Reveal>
       </div>
     </section>
