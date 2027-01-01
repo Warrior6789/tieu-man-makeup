@@ -9,7 +9,6 @@ import FaqSection from './components/FaqSection'
 import ProcessAndTestimonials from './components/ProcessAndTestimonials'
 import ContactSection from './components/ContactSection'
 import Footer from './components/Footer'
-import FloatingDock from './components/FloatingDock'
 import { CursorAura } from './components/ArtisticMotion'
 import { LuxuryPreloader, ScrollProgressBar } from './components/LuxuryPreloader'
 
@@ -32,7 +31,6 @@ export default function App() {
         <ContactSection />
       </main>
       <Footer />
-      <FloatingDock />
     </div>
   )
 }
