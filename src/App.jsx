@@ -12,7 +12,7 @@ import { CursorAura } from './components/ArtisticMotion'
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-[#FAF7F2] text-[#1C1917]">
+    <div className="relative min-h-screen bg-[#FDF9FA] text-[#231C1E]">
       <CursorAura />
       <Navbar />
       <main>

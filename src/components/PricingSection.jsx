@@ -4,7 +4,7 @@ import { Reveal } from './ArtisticMotion'
 
 export default function PricingSection() {
   return (
-    <section id="pricing" className="bg-[#F2ECE1]/70 py-24 lg:py-32">
+    <section id="pricing" className="bg-[#F7EBEE]/60 py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Header */}
         <Reveal>
@@ -25,12 +25,12 @@ export default function PricingSection() {
               <div
                 className={`relative flex w-full flex-col rounded-3xl p-8 sm:p-9 transition-all duration-500 ${
                   pkg.featured
-                    ? 'bg-[#141210] text-[#FAF7F2] shadow-[0_28px_70px_rgba(20,18,16,0.22)] lg:-translate-y-3 border border-[#B89768]/50'
-                    : 'bg-[#FAF7F2] text-[#1C1917] border border-[#E8DFD1] hover:-translate-y-1 hover:border-[#B89768]/60 hover:shadow-[0_20px_48px_rgba(20,18,16,0.06)]'
+                    ? 'bg-[#211A1D] text-[#FDF9FA] shadow-[0_28px_70px_rgba(33,26,29,0.22)] lg:-translate-y-3 border border-[#B9838E]/50'
+                    : 'bg-[#FDF9FA] text-[#231C1E] border border-[#EDDDE2] hover:-translate-y-1 hover:border-[#B9838E]/60 hover:shadow-[0_20px_48px_rgba(33,26,29,0.06)]'
                 }`}
               >
                 {pkg.badge && (
-                  <div className="absolute -top-3.5 left-8 inline-flex items-center gap-1.5 rounded-full bg-[#B89768] px-4 py-1 text-[10px] font-medium tracking-[0.2em] text-[#141210] uppercase">
+                  <div className="absolute -top-3.5 left-8 inline-flex items-center gap-1.5 rounded-full bg-[#B9838E] px-4 py-1 text-[10px] font-medium tracking-[0.2em] text-[#FDF9FA] uppercase">
                     <Sparkles className="h-3 w-3" />
                     <span>{pkg.badge}</span>
                   </div>

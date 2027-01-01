@@ -3,7 +3,7 @@ import { X, ChevronLeft, ChevronRight, ZoomIn } from 'lucide-react'
 import { PORTFOLIO_ITEMS } from '../data/atelierData'
 import { Reveal, ImageReveal } from './ArtisticMotion'
 
-const CATEGORIES = ['Tất cả', 'Cô dâu', 'Dự tiệc', 'Editorial']
+const CATEGORIES = ['Tất cả', 'Cô dâu Douyin', 'Cổ điển & Tiệc', 'Cổ trang & Kimono']
 
 export default function PortfolioSection() {
   const [activeCategory, setActiveCategory] = useState('Tất cả')

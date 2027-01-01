@@ -26,7 +26,7 @@ export default function Navbar() {
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
           scrolled
-            ? 'bg-[#FAF7F2]/92 backdrop-blur-md border-b border-[#E8DFD1] py-3.5 shadow-[0_4px_24px_rgba(20,18,16,0.04)]'
+            ? 'bg-[#FDF9FA]/92 backdrop-blur-md border-b border-[#EDDDE2] py-3.5 shadow-[0_4px_24px_rgba(33,26,29,0.04)]'
             : 'bg-transparent py-6'
         }`}
       >
@@ -36,7 +36,7 @@ export default function Navbar() {
             <span className="font-editorial text-2xl font-medium tracking-[0.22em] text-[#1C1917] sm:text-[26px]">
               TIỂU MẪN
             </span>
-            <span className="mt-1 text-[9px] font-medium tracking-[0.36em] text-[#B89768] uppercase">
+            <span className="mt-1 text-[9px] font-medium tracking-[0.36em] text-[#B9838E] uppercase">
               Makeup
             </span>
           </a>

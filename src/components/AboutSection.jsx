@@ -1,41 +1,41 @@
-import { Sparkles, Feather, ShieldCheck } from 'lucide-react'
+import { Sparkles, Heart, ShieldCheck } from 'lucide-react'
 import { Reveal, ImageReveal } from './ArtisticMotion'
 
 const PILLARS = [
   {
-    icon: Feather,
-    title: 'Nền mỏng tựa lụa',
-    desc: 'Căng mịn tự nhiên, bền màu 14 giờ.',
+    icon: Sparkles,
+    title: 'Nền sứ căng mướt',
+    desc: 'Trong trẻo chuẩn Douyin, bền đẹp suốt ngày dài.',
   },
   {
-    icon: Sparkles,
-    title: 'Cá nhân hóa 1:1',
-    desc: 'Thiết kế riêng theo đường nét & ánh sáng.',
+    icon: Heart,
+    title: 'Má hồng dâu & Mi búp bê',
+    desc: 'Đôi mắt long lanh, má ửng ngọt ngào trẻ trung.',
   },
   {
     icon: ShieldCheck,
     title: '100% High-End',
-    desc: 'Chanel, Dior, Armani & La Mer chính hãng.',
+    desc: 'Dior, Chanel, YSL & bảng màu chính hãng tuyển chọn.',
   },
 ]
 
 export default function AboutSection() {
   return (
-    <section id="about" className="bg-[#FAF7F2] py-24 lg:py-32">
+    <section id="about" className="bg-[#FDF9FA] py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
-          {/* Portrait Image with Curtain Reveal */}
+          {/* High-End Kit Flatlay echoing @tieuman1011 avatar */}
           <div className="lg:col-span-5">
             <ImageReveal
-              src="/images/artist-portrait.jpg"
-              alt="Tiểu Mẫn — Founder & Lead Makeup Artist"
-              className="aspect-[4/5] rounded-t-[200px] rounded-b-[28px] bg-[#E8DFD1] shadow-[0_24px_56px_rgba(20,18,16,0.09)]"
+              src="/images/style-cosmetics.jpg"
+              alt="Bộ mỹ phẩm High-End tuyển chọn của Tiểu Mẫn Makeup"
+              className="aspect-[4/5] rounded-t-[200px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_24px_56px_rgba(33,26,29,0.09)]"
               imgClassName="hover:scale-105"
             />
             <Reveal delay={180}>
-              <div className="mt-4 flex items-center justify-between border-t border-[#E8DFD1] pt-3 text-[11px] tracking-[0.18em] text-[#6E655E] uppercase">
-                <span>Tiểu Mẫn — Lead MUA</span>
-                <span className="text-[#B89768]">Est. 2024</span>
+              <div className="mt-4 flex items-center justify-between border-t border-[#EDDDE2] pt-3 text-[11px] tracking-[0.18em] text-[#736469] uppercase">
+                <span>Tiểu Mẫn — Makeup Artist</span>
+                <span className="text-[#B9838E]">Est. 2024</span>
               </div>
             </Reveal>
           </div>
@@ -43,36 +43,36 @@ export default function AboutSection() {
           {/* Poetic Minimal Editorial Copy */}
           <div className="lg:col-span-7">
             <Reveal>
-              <p className="text-[11px] font-medium tracking-[0.3em] text-[#B89768] uppercase">
-                Triết lý thẩm mỹ
+              <p className="text-[11px] font-medium tracking-[0.3em] text-[#B9838E] uppercase">
+                Dấu ấn Tiểu Mẫn
               </p>
-              <h2 className="mt-4 font-editorial text-4xl leading-[1.1] font-light text-[#1C1917] sm:text-5xl">
-                Vẻ đẹp tinh tế &amp;{' '}
-                <span className="italic text-[#9C7B4F]">vượt thời gian</span>
+              <h2 className="mt-4 font-editorial text-4xl leading-[1.1] font-light text-[#231C1E] sm:text-5xl">
+                Một chút cổ điển,{' '}
+                <span className="italic text-[#A46B76]">một chút kiêu sa</span>
               </h2>
             </Reveal>
 
             <Reveal delay={140}>
-              <blockquote className="mt-8 border-l-2 border-[#B89768] pl-6 font-editorial text-2xl leading-relaxed italic text-[#1C1917]/85 sm:text-[26px]">
-                “Để 10 năm sau nhìn lại, bạn vẫn thấy chính mình ở phiên bản rạng rỡ và thanh lịch
-                nhất.”
+              <blockquote className="mt-8 border-l-2 border-[#B9838E] pl-6 font-editorial text-2xl leading-relaxed italic text-[#231C1E]/85 sm:text-[26px]">
+                “Nhẹ nhàng nhưng không tầm thường — mỗi layout đều mang nét ngọt ngào trong trẻo
+                cùng sự chăm chút tỉ mỉ đến từng sợi mi.”
               </blockquote>
             </Reveal>
 
             {/* 3 Clean Pillars */}
-            <div className="mt-12 grid gap-6 sm:grid-cols-3 border-t border-[#E8DFD1] pt-9">
+            <div className="mt-12 grid gap-6 sm:grid-cols-3 border-t border-[#EDDDE2] pt-9">
               {PILLARS.map((item, i) => {
                 const Icon = item.icon
                 return (
                   <Reveal key={item.title} delay={220 + i * 110}>
                     <div className="group">
-                      <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#B89768]/35 bg-[#F2ECE1] text-[#9C7B4F] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#141210] group-hover:text-[#D4B88C]">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#B9838E]/35 bg-[#F7EBEE] text-[#A46B76] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#211A1D] group-hover:text-[#DDAEB7]">
                         <Icon className="h-4 w-4" />
                       </div>
-                      <h3 className="mt-4 font-editorial text-xl font-medium text-[#1C1917]">
+                      <h3 className="mt-4 font-editorial text-xl font-medium text-[#231C1E]">
                         {item.title}
                       </h3>
-                      <p className="mt-1.5 text-xs leading-relaxed font-light text-[#6E655E]">
+                      <p className="mt-1.5 text-xs leading-relaxed font-light text-[#736469]">
                         {item.desc}
                       </p>
                     </div>

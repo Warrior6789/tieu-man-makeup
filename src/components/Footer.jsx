@@ -2,12 +2,12 @@ import { ArrowUp } from 'lucide-react'
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#141210] py-12 text-[#FAF7F2]">
+    <footer className="border-t border-white/10 bg-[#211A1D] py-12 text-[#FDF9FA]">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 sm:flex-row lg:px-10">
         <div className="text-center sm:text-left">
           <p className="font-editorial text-xl tracking-[0.24em]">TIỂU MẪN</p>
-          <p className="mt-1 text-[10px] tracking-[0.32em] text-[#D4B88C] uppercase">
-            Makeup • Luxury Bridal &amp; Editorial
+          <p className="mt-1 text-[10px] tracking-[0.32em] text-[#DDAEB7] uppercase">
+            Makeup • Douyin Bridal &amp; Concept
           </p>
         </div>
 

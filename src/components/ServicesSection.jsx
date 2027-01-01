@@ -4,7 +4,7 @@ import { Reveal, ImageReveal } from './ArtisticMotion'
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="bg-[#F2ECE1]/65 py-24 lg:py-32">
+    <section id="services" className="bg-[#F7EBEE]/55 py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Section Header */}
         <Reveal>

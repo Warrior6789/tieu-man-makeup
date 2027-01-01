@@ -15,78 +15,81 @@ export default function Hero() {
   const parallaxBadge = Math.min(scrollY * -0.05, 0)
 
   return (
-    <section className="relative overflow-hidden bg-[#FAF7F2] pt-28 pb-20 lg:pt-36 lg:pb-28">
-      {/* Ambient slowly breathing champagne orbs */}
+    <section className="relative overflow-hidden bg-[#FDF9FA] pt-28 pb-20 lg:pt-36 lg:pb-28">
+      {/* Ambient slowly breathing rose-pearl orbs */}
       <div
         aria-hidden="true"
-        className="animate-float-slow pointer-events-none absolute -top-24 right-4 h-[520px] w-[520px] rounded-full bg-[#B89768]/12 blur-3xl"
+        className="animate-float-slow pointer-events-none absolute -top-24 right-4 h-[520px] w-[520px] rounded-full bg-[#DDAEB7]/25 blur-3xl"
       />
       <div
         aria-hidden="true"
-        className="animate-float-delayed pointer-events-none absolute bottom-0 -left-28 h-[420px] w-[420px] rounded-full bg-[#E8DFD1]/70 blur-3xl"
+        className="animate-float-delayed pointer-events-none absolute bottom-0 -left-28 h-[420px] w-[420px] rounded-full bg-[#F7EBEE]/90 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Editorial Copy Column */}
           <div className="lg:col-span-6">
-            <div className="animate-hero-1 inline-flex items-center gap-2.5 rounded-full border border-[#B89768]/35 bg-[#F2ECE1]/70 px-4 py-1.5 text-[10px] font-medium tracking-[0.26em] text-[#8E7047] uppercase">
-              <Sparkles className="h-3 w-3 text-[#B89768]" />
-              <span>Makeup Atelier • TP. Hồ Chí Minh</span>
+            <div className="animate-hero-1 inline-flex items-center gap-2.5 rounded-full border border-[#B9838E]/35 bg-[#F7EBEE]/85 px-4 py-1.5 text-[10px] font-medium tracking-[0.26em] text-[#9A636E] uppercase">
+              <Sparkles className="h-3 w-3 text-[#B9838E]" />
+              <span>Douyin Bridal • Vintage • Concept</span>
             </div>
 
-            <h1 className="animate-hero-2 mt-7 font-editorial text-5xl leading-[1.04] font-light tracking-[-0.01em] text-[#1C1917] sm:text-6xl lg:text-[72px]">
-              Tôn vinh vẻ đẹp{' '}
-              <span className="shimmer-gold italic">nguyên bản</span> &amp; thanh lịch.
+            <h1 className="animate-hero-2 mt-7 font-editorial text-5xl leading-[1.04] font-light tracking-[-0.01em] text-[#231C1E] sm:text-6xl lg:text-[72px]">
+              Nhẹ nhàng nhưng{' '}
+              <span className="shimmer-gold italic">không tầm thường</span>.
             </h1>
 
-            <p className="animate-hero-3 mt-6 max-w-md text-sm leading-7 font-light text-[#6E655E] sm:text-base">
-              Nghệ thuật trang điểm tối giản cho cô dâu, đêm tiệc và ống kính editorial.
+            <p className="animate-hero-3 mt-6 max-w-md text-sm leading-7 font-light text-[#736469] sm:text-base">
+              Phong cách trang điểm ngọt ngào, nền sứ trong veo chuẩn Douyin cho cô dâu công chúa,
+              dự tiệc cổ điển và concept Cổ trang – Kimono.
             </p>
 
             {/* Primary & Secondary CTAs */}
             <div className="animate-hero-4 mt-9 flex flex-wrap items-center gap-4">
               <a
                 href="#portfolio"
-                className="group inline-flex items-center gap-3 rounded-full bg-[#141210] px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#FAF7F2] uppercase transition-all duration-300 hover:bg-[#B89768] hover:shadow-[0_14px_34px_rgba(184,151,104,0.32)]"
+                className="group inline-flex items-center gap-3 rounded-full bg-[#211A1D] px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#FDF9FA] uppercase transition-all duration-300 hover:bg-[#B9838E] hover:shadow-[0_14px_34px_rgba(185,131,142,0.35)]"
               >
                 <span>Xem bộ sưu tập</span>
                 <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
 
               <a
-                href="#contact"
-                className="inline-flex items-center gap-2 rounded-full border border-[#1C1917]/20 px-7 py-4 text-xs font-medium tracking-[0.2em] text-[#1C1917] uppercase transition-all duration-300 hover:border-[#B89768] hover:text-[#9C7B4F]"
+                href="https://www.tiktok.com/@tieuman1011"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-[#231C1E]/20 px-7 py-4 text-xs font-medium tracking-[0.2em] text-[#231C1E] uppercase transition-all duration-300 hover:border-[#B9838E] hover:text-[#A46B76]"
               >
-                Liên hệ
+                TikTok @tieuman1011
               </a>
             </div>
 
             {/* Minimal Metrics */}
-            <div className="animate-hero-4 mt-12 flex items-center gap-10 border-t border-[#E8DFD1] pt-7 max-w-md">
+            <div className="animate-hero-4 mt-12 flex items-center gap-10 border-t border-[#EDDDE2] pt-7 max-w-md">
               <div>
-                <p className="font-editorial text-3xl font-medium text-[#1C1917] sm:text-4xl">
-                  2<span className="text-[#B89768]">+</span>
+                <p className="font-editorial text-3xl font-medium text-[#231C1E] sm:text-4xl">
+                  2<span className="text-[#B9838E]">+</span>
                 </p>
-                <p className="mt-0.5 text-[10px] tracking-[0.16em] text-[#6E655E] uppercase">
+                <p className="mt-0.5 text-[10px] tracking-[0.16em] text-[#736469] uppercase">
                   Năm nghề
                 </p>
               </div>
-              <div className="h-8 w-[1px] bg-[#E8DFD1]" />
+              <div className="h-8 w-[1px] bg-[#EDDDE2]" />
               <div>
-                <p className="font-editorial text-3xl font-medium text-[#1C1917] sm:text-4xl">
-                  500<span className="text-[#B89768]">+</span>
+                <p className="font-editorial text-3xl font-medium text-[#231C1E] sm:text-4xl">
+                  8.4K<span className="text-[#B9838E]">+</span>
                 </p>
-                <p className="mt-0.5 text-[10px] tracking-[0.16em] text-[#6E655E] uppercase">
-                  Cô dâu &amp; VIP
+                <p className="mt-0.5 text-[10px] tracking-[0.16em] text-[#736469] uppercase">
+                  Lượt yêu thích
                 </p>
               </div>
-              <div className="h-8 w-[1px] bg-[#E8DFD1]" />
+              <div className="h-8 w-[1px] bg-[#EDDDE2]" />
               <div>
-                <p className="font-editorial text-3xl font-medium text-[#1C1917] sm:text-4xl">
-                  100<span className="text-[#B89768]">%</span>
+                <p className="font-editorial text-3xl font-medium text-[#231C1E] sm:text-4xl">
+                  100<span className="text-[#B9838E]">%</span>
                 </p>
-                <p className="mt-0.5 text-[10px] tracking-[0.16em] text-[#6E655E] uppercase">
+                <p className="mt-0.5 text-[10px] tracking-[0.16em] text-[#736469] uppercase">
                   High-End
                 </p>
               </div>
@@ -102,37 +105,37 @@ export default function Hero() {
               {/* Rotating circular editorial seal */}
               <RotatingSeal className="absolute -top-8 -right-6 z-20 hidden sm:flex" />
 
-              {/* Decorative thin champagne arch frame offset */}
+              {/* Decorative thin rose-champagne arch frame offset */}
               <div
                 aria-hidden="true"
-                className="absolute -inset-3 translate-x-3 translate-y-3 rounded-t-[260px] rounded-b-[32px] border border-[#B89768]/40 hidden sm:block"
+                className="absolute -inset-3 translate-x-3 translate-y-3 rounded-t-[260px] rounded-b-[32px] border border-[#B9838E]/40 hidden sm:block"
               />
 
               {/* Main Arched Editorial Image with Silk Curtain Reveal */}
               <ImageReveal
-                src="/images/hero-editorial.jpg"
-                alt="Tiểu Mẫn Makeup — Phong cách trang điểm trong suốt sang trọng"
-                className="aspect-[4/5] rounded-t-[250px] rounded-b-[28px] bg-[#E8DFD1] shadow-[0_28px_68px_rgba(20,18,16,0.13)]"
+                src="/images/hero-douyin-bridal.jpg"
+                alt="Tiểu Mẫn Makeup — Phong cách Cô Dâu Công Chúa Douyin trong suốt"
+                className="aspect-[4/5] rounded-t-[250px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_28px_68px_rgba(33,26,29,0.12)]"
                 imgClassName="hover:scale-105"
               >
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#141210]/25 via-transparent to-transparent" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#211A1D]/20 via-transparent to-transparent" />
               </ImageReveal>
 
               {/* Floating Editorial Signature Card */}
               <div
                 style={{ transform: `translate3d(0, ${parallaxBadge}px, 0)` }}
-                className="absolute -bottom-6 left-4 right-4 sm:right-auto sm:-left-10 sm:w-72 rounded-2xl border border-[#E8DFD1] bg-[#FAF7F2]/92 p-4 backdrop-blur-md shadow-[0_16px_38px_rgba(20,18,16,0.1)]"
+                className="absolute -bottom-6 left-4 right-4 sm:right-auto sm:-left-10 sm:w-76 rounded-2xl border border-[#EDDDE2] bg-[#FDF9FA]/92 p-4 backdrop-blur-md shadow-[0_16px_38px_rgba(33,26,29,0.1)]"
               >
                 <div className="flex items-center gap-3.5">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#141210] text-[#D4B88C]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#211A1D] text-[#DDAEB7]">
                     <Sparkles className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="text-[10px] font-medium tracking-[0.2em] text-[#B89768] uppercase">
+                    <p className="text-[10px] font-medium tracking-[0.2em] text-[#B9838E] uppercase">
                       Signature Look
                     </p>
-                    <p className="mt-0.5 text-xs text-[#1C1917]">
-                      Nền trong suốt • Thanh lịch tự nhiên
+                    <p className="mt-0.5 text-xs text-[#231C1E]">
+                      Nền sứ hồng dâu • Mi búp bê ngọt ngào
                     </p>
                   </div>
                 </div>
@@ -142,9 +145,9 @@ export default function Hero() {
         </div>
 
         {/* Minimalist Scroll Cue */}
-        <div className="mt-16 hidden items-center gap-3 text-[10px] tracking-[0.28em] text-[#6E655E]/70 uppercase lg:flex">
-          <div className="h-10 w-[1px] overflow-hidden bg-[#E8DFD1]">
-            <div className="h-full w-full bg-[#B89768] animate-scroll-line" />
+        <div className="mt-16 hidden items-center gap-3 text-[10px] tracking-[0.28em] text-[#736469]/70 uppercase lg:flex">
+          <div className="h-10 w-[1px] overflow-hidden bg-[#EDDDE2]">
+            <div className="h-full w-full bg-[#B9838E] animate-scroll-line" />
           </div>
           <span>Cuộn để khám phá</span>
         </div>
