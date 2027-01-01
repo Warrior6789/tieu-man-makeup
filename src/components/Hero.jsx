@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowDownRight, Sparkles } from 'lucide-react'
 import { ImageReveal, RotatingSeal } from './ArtisticMotion'
+import { Tilt3D, FloatingPearls3D } from './Motion3D'
 
 export default function Hero() {
   const [scrollY, setScrollY] = useState(0)
@@ -11,11 +12,13 @@ export default function Hero() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  const parallaxImg = Math.min(scrollY * 0.08, 42)
-  const parallaxBadge = Math.min(scrollY * -0.05, 0)
+  const parallaxImg = Math.min(scrollY * 0.06, 36)
 
   return (
     <section className="relative overflow-hidden bg-[#FDF9FA] pt-28 pb-20 lg:pt-36 lg:pb-28">
+      {/* 3D Floating Pearls */}
+      <FloatingPearls3D variant="light" />
+
       {/* Ambient slowly breathing rose-pearl orbs */}
       <div
         aria-hidden="true"
@@ -32,7 +35,7 @@ export default function Hero() {
           <div className="lg:col-span-6">
             <div className="animate-hero-1 inline-flex items-center gap-2.5 rounded-full border border-[#B9838E]/35 bg-[#F7EBEE]/85 px-4 py-1.5 text-[10px] font-medium tracking-[0.26em] text-[#9A636E] uppercase">
               <Sparkles className="h-3 w-3 text-[#B9838E]" />
-              <span>Douyin Bridal • Vintage • Concept</span>
+              <span>Freelance Makeup Artist • Makeup Tận Nơi</span>
             </div>
 
             <h1 className="animate-hero-2 mt-7 font-editorial text-5xl leading-[1.04] font-light tracking-[-0.01em] text-[#231C1E] sm:text-6xl lg:text-[72px]">
@@ -41,8 +44,8 @@ export default function Hero() {
             </h1>
 
             <p className="animate-hero-3 mt-6 max-w-md text-sm leading-7 font-light text-[#736469] sm:text-base">
-              Phong cách trang điểm ngọt ngào, nền sứ trong veo chuẩn Douyin cho cô dâu công chúa,
-              dự tiệc cổ điển và concept Cổ trang – Kimono.
+              Phong cách trang điểm ngọt ngào, nền sứ trong veo chuẩn Douyin — nhận makeup tận nơi
+              cho cô dâu công chúa, dự tiệc cổ điển và concept Cổ trang.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -51,7 +54,7 @@ export default function Hero() {
                 href="#portfolio"
                 className="group inline-flex items-center gap-3 rounded-full bg-[#211A1D] px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#FDF9FA] uppercase transition-all duration-300 hover:bg-[#B9838E] hover:shadow-[0_14px_34px_rgba(185,131,142,0.35)]"
               >
-                <span>Xem bộ sưu tập</span>
+                <span>Xem bộ sưu tập 3D</span>
                 <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
 
@@ -96,50 +99,68 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Editorial Portrait Column with Parallax + Rotating Seal */}
+          {/* Interactive 3D Diorama Portrait Column */}
           <div className="relative lg:col-span-6">
             <div
               style={{ transform: `translate3d(0, ${parallaxImg}px, 0)` }}
               className="relative mx-auto max-w-[460px] transition-transform duration-150 ease-out lg:ml-auto lg:mr-0"
             >
-              {/* Rotating circular editorial seal */}
-              <RotatingSeal className="absolute -top-8 -right-6 z-20 hidden sm:flex" />
-
-              {/* Decorative thin rose-champagne arch frame offset */}
-              <div
-                aria-hidden="true"
-                className="absolute -inset-3 translate-x-3 translate-y-3 rounded-t-[260px] rounded-b-[32px] border border-[#B9838E]/40 hidden sm:block"
-              />
-
-              {/* Main Arched Editorial Image with Silk Curtain Reveal */}
-              <ImageReveal
-                src="/images/hero-douyin-bridal.png"
-                alt="Tiểu Mẫn Makeup — Phong cách Cô Dâu Công Chúa Douyin trong suốt"
-                className="aspect-[4/5] rounded-t-[250px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_28px_68px_rgba(33,26,29,0.12)]"
-                imgClassName="hover:scale-105"
+              <Tilt3D
+                maxTilt={9}
+                scale={1.015}
+                glare={false}
+                className="relative rounded-t-[250px] rounded-b-[28px]"
               >
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#211A1D]/20 via-transparent to-transparent" />
-              </ImageReveal>
+                {/* Z-Layer 1: Offset champagne arch frame */}
+                <div
+                  aria-hidden="true"
+                  style={{ transform: 'translateZ(-18px)' }}
+                  className="absolute -inset-3 translate-x-3 translate-y-3 rounded-t-[260px] rounded-b-[32px] border border-[#B9838E]/45 hidden sm:block"
+                />
 
-              {/* Floating Editorial Signature Card */}
-              <div
-                style={{ transform: `translate3d(0, ${parallaxBadge}px, 0)` }}
-                className="absolute -bottom-6 left-4 right-4 sm:right-auto sm:-left-10 sm:w-76 rounded-2xl border border-[#EDDDE2] bg-[#FDF9FA]/92 p-4 backdrop-blur-md shadow-[0_16px_38px_rgba(33,26,29,0.1)]"
-              >
-                <div className="flex items-center gap-3.5">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#211A1D] text-[#DDAEB7]">
-                    <Sparkles className="h-4 w-4" />
-                  </div>
-                  <div>
-                    <p className="text-[10px] font-medium tracking-[0.2em] text-[#B9838E] uppercase">
-                      Signature Look
-                    </p>
-                    <p className="mt-0.5 text-xs text-[#231C1E]">
-                      Nền sứ hồng dâu • Mi búp bê ngọt ngào
-                    </p>
+                {/* Z-Layer 2: Main Arched Editorial Image */}
+                <div
+                  style={{ transform: 'translateZ(20px)' }}
+                  className="relative overflow-hidden rounded-t-[250px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_32px_72px_rgba(33,26,29,0.16)]"
+                >
+                  <ImageReveal
+                    src="/images/hero-douyin-bridal.png"
+                    alt="Tiểu Mẫn Makeup — Phong cách Cô Dâu Công Chúa Douyin trong suốt"
+                    className="aspect-[4/5]"
+                    imgClassName="hover:scale-105"
+                  >
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#211A1D]/20 via-transparent to-transparent" />
+                  </ImageReveal>
+                </div>
+
+                {/* Z-Layer 3: Floating Rotating Seal */}
+                <div
+                  style={{ transform: 'translateZ(56px)' }}
+                  className="absolute -top-8 -right-6 z-20 hidden sm:block"
+                >
+                  <RotatingSeal />
+                </div>
+
+                {/* Z-Layer 4: Floating Glass Signature Card */}
+                <div
+                  style={{ transform: 'translateZ(68px)' }}
+                  className="absolute -bottom-6 left-4 right-4 sm:right-auto sm:-left-10 sm:w-76 rounded-2xl border border-[#EDDDE2] bg-[#FDF9FA]/92 p-4 backdrop-blur-md shadow-[0_20px_44px_rgba(33,26,29,0.14)]"
+                >
+                  <div className="flex items-center gap-3.5">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#211A1D] text-[#DDAEB7]">
+                      <Sparkles className="h-4 w-4" />
+                    </div>
+                    <div>
+                      <p className="text-[10px] font-medium tracking-[0.2em] text-[#B9838E] uppercase">
+                        Signature Look
+                      </p>
+                      <p className="mt-0.5 text-xs text-[#231C1E]">
+                        Nền sứ hồng dâu • Mi búp bê ngọt ngào
+                      </p>
+                    </div>
                   </div>
                 </div>
-              </div>
+              </Tilt3D>
             </div>
           </div>
         </div>
@@ -149,7 +170,7 @@ export default function Hero() {
           <div className="h-10 w-[1px] overflow-hidden bg-[#EDDDE2]">
             <div className="h-full w-full bg-[#B9838E] animate-scroll-line" />
           </div>
-          <span>Cuộn để khám phá</span>
+          <span>Di chuột lên ảnh để cảm nhận chiều sâu 3D</span>
         </div>
       </div>
     </section>

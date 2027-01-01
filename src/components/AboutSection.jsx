@@ -1,5 +1,6 @@
 import { Sparkles, Heart, ShieldCheck } from 'lucide-react'
 import { Reveal, ImageReveal } from './ArtisticMotion'
+import { Tilt3D } from './Motion3D'
 
 const PILLARS = [
   {
@@ -24,17 +25,23 @@ export default function AboutSection() {
     <section id="about" className="bg-[#FDF9FA] py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
-          {/* High-End Kit Flatlay echoing @tieuman1011 avatar */}
+          {/* High-End Kit Flatlay with 3D Tilt */}
           <div className="lg:col-span-5">
-            <ImageReveal
-              src="/images/style-cosmetics.png"
-              alt="Bộ mỹ phẩm High-End tuyển chọn của Tiểu Mẫn Makeup"
-              className="aspect-[4/5] rounded-t-[200px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_24px_56px_rgba(33,26,29,0.09)]"
-              imgClassName="hover:scale-105"
-            />
+            <Tilt3D
+              maxTilt={8}
+              scale={1.015}
+              className="rounded-t-[200px] rounded-b-[28px]"
+            >
+              <ImageReveal
+                src="/images/style-cosmetics.png"
+                alt="Bộ mỹ phẩm High-End tuyển chọn của Tiểu Mẫn Makeup"
+                className="aspect-[4/5] rounded-t-[200px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_26px_60px_rgba(33,26,29,0.11)]"
+                imgClassName="hover:scale-105"
+              />
+            </Tilt3D>
             <Reveal delay={180}>
               <div className="mt-4 flex items-center justify-between border-t border-[#EDDDE2] pt-3 text-[11px] tracking-[0.18em] text-[#736469] uppercase">
-                <span>Tiểu Mẫn — Makeup Artist</span>
+                <span>Tiểu Mẫn — Freelance MUA</span>
                 <span className="text-[#B9838E]">Est. 2024</span>
               </div>
             </Reveal>

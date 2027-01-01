@@ -127,7 +127,7 @@ export default function Navbar() {
               <ArrowUpRight className="h-4 w-4" />
             </a>
             <p className="mt-4 text-center text-xs text-white/50">
-              Quận 3, TP. Hồ Chí Minh • 0908 686 248
+              Makeup tận nơi • TikTok @tieuman1011
             </p>
           </div>
         </div>

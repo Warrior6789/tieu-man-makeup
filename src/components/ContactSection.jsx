@@ -1,30 +1,31 @@
-import { MapPin, Phone, Clock, Sparkles, ArrowUpRight } from 'lucide-react'
+import { MapPin, Clock, Sparkles, Navigation, ArrowUpRight } from 'lucide-react'
 import { Reveal } from './ArtisticMotion'
+import { Tilt3D, FloatingPearls3D } from './Motion3D'
 
 const CONTACT_ITEMS = [
+  {
+    icon: Navigation,
+    label: 'Hình thức',
+    value: 'Makeup tận nơi • Khách book là đi',
+    href: null,
+  },
+  {
+    icon: Clock,
+    label: 'Thời gian',
+    value: 'Linh hoạt 24/7 • Hỗ trợ lễ sáng sớm',
+    href: null,
+  },
+  {
+    icon: MapPin,
+    label: 'Khu vực di chuyển',
+    value: 'Tiền Giang • TP. HCM & Đi tỉnh',
+    href: null,
+  },
   {
     icon: Sparkles,
     label: 'TikTok Chính Thức',
     value: '@tieuman1011',
     href: 'https://www.tiktok.com/@tieuman1011',
-  },
-  {
-    icon: Phone,
-    label: 'Hotline / Zalo',
-    value: '0908 686 248',
-    href: 'tel:0908686248',
-  },
-  {
-    icon: MapPin,
-    label: 'Khu vực',
-    value: 'TP. Hồ Chí Minh & Tiền Giang',
-    href: null,
-  },
-  {
-    icon: Clock,
-    label: 'Giờ làm việc',
-    value: '08:00 – 20:00 hằng ngày',
-    href: null,
   },
 ]
 
@@ -34,6 +35,9 @@ export default function ContactSection() {
       id="contact"
       className="relative overflow-hidden bg-[#211A1D] py-24 text-[#FDF9FA] lg:py-32"
     >
+      {/* 3D Floating Pearls on dark velvet */}
+      <FloatingPearls3D variant="dark" />
+
       {/* Subtle warm rose-pearl ambient glow */}
       <div
         aria-hidden="true"
@@ -44,15 +48,15 @@ export default function ContactSection() {
         <Reveal>
           <div className="text-center">
             <p className="text-[11px] font-medium tracking-[0.3em] text-[#DDAEB7] uppercase">
-              Kết nối &amp; Theo dõi
+              Freelance Makeup Artist
             </p>
             <h2 className="mt-4 font-editorial text-4xl leading-tight font-light sm:text-5xl lg:text-6xl">
-              Theo dõi thêm mẫu mới tại{' '}
+              Kết nối cùng{' '}
               <span className="shimmer-gold italic">Tiểu Mẫn Makeup</span>
             </h2>
             <p className="mx-auto mt-4 max-w-md text-sm font-light text-white/65">
-              Cập nhật liên tục các layout cô dâu Douyin, cổ điển kiêu sa và concept Cổ trang – Kimono
-              mỗi tuần trên TikTok.
+              Xem thêm các mẫu cô dâu Douyin, cổ điển kiêu sa và nhắn tin trực tiếp qua TikTok khi
+              bạn cần makeup tận nơi.
             </p>
           </div>
         </Reveal>
@@ -63,26 +67,36 @@ export default function ContactSection() {
             const Wrapper = item.href ? 'a' : 'div'
             return (
               <Reveal key={item.label} delay={i * 90} className="flex">
-                <Wrapper
-                  {...(item.href
-                    ? {
-                        href: item.href,
-                        target: item.href.startsWith('http') ? '_blank' : undefined,
-                        rel: item.href.startsWith('http') ? 'noreferrer' : undefined,
-                      }
-                    : {})}
-                  className="group flex w-full flex-col items-center rounded-3xl border border-white/10 bg-white/[0.03] p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:border-[#DDAEB7]/45 hover:bg-white/[0.06]"
+                <Tilt3D
+                  maxTilt={10}
+                  scale={1.03}
+                  glareColor="rgba(221, 174, 183, 0.25)"
+                  className="flex w-full rounded-3xl"
                 >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#DDAEB7] transition-colors group-hover:bg-[#B9838E] group-hover:text-[#211A1D]">
-                    <Icon className="h-4 w-4" />
-                  </div>
-                  <p className="mt-4 text-[10px] font-medium tracking-[0.22em] text-[#DDAEB7] uppercase">
-                    {item.label}
-                  </p>
-                  <p className="mt-1.5 text-xs leading-relaxed font-light text-white/85">
-                    {item.value}
-                  </p>
-                </Wrapper>
+                  <Wrapper
+                    {...(item.href
+                      ? {
+                          href: item.href,
+                          target: '_blank',
+                          rel: 'noreferrer',
+                        }
+                      : {})}
+                    className="group flex w-full flex-col items-center rounded-3xl border border-white/10 bg-white/[0.04] p-6 text-center backdrop-blur-sm transition-colors duration-300 hover:border-[#DDAEB7]/50 hover:bg-white/[0.07]"
+                  >
+                    <div
+                      style={{ transform: 'translateZ(24px)' }}
+                      className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/5 text-[#DDAEB7] transition-colors group-hover:bg-[#B9838E] group-hover:text-[#211A1D]"
+                    >
+                      <Icon className="h-4 w-4" />
+                    </div>
+                    <p className="mt-4 text-[10px] font-medium tracking-[0.22em] text-[#DDAEB7] uppercase">
+                      {item.label}
+                    </p>
+                    <p className="mt-1.5 text-xs leading-relaxed font-light text-white/85">
+                      {item.value}
+                    </p>
+                  </Wrapper>
+                </Tilt3D>
               </Reveal>
             )
           })}
@@ -94,17 +108,10 @@ export default function ContactSection() {
               href="https://www.tiktok.com/@tieuman1011"
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-[#B9838E] px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#211A1D] uppercase transition-all duration-300 hover:bg-[#DDAEB7]"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-[#B9838E] px-9 py-4 text-xs font-medium tracking-[0.2em] text-[#211A1D] uppercase transition-all duration-300 hover:bg-[#DDAEB7] hover:shadow-[0_14px_34px_rgba(221,174,183,0.3)]"
             >
               <span>Xem TikTok @tieuman1011</span>
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
-            <a
-              href="tel:0908686248"
-              className="inline-flex items-center gap-2.5 rounded-full border border-white/20 px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#FDF9FA] uppercase transition-all duration-300 hover:border-[#DDAEB7] hover:text-[#DDAEB7]"
-            >
-              <span>Liên hệ Zalo</span>
-              <ArrowUpRight className="h-4 w-4" />
             </a>
           </div>
         </Reveal>
