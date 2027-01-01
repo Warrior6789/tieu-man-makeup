@@ -18,7 +18,7 @@ export default function Footer() {
         <a
           href="#"
           aria-label="Lên đầu trang"
-          className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2 text-[10px] tracking-[0.22em] text-white/75 uppercase transition-colors hover:border-[#D4B88C] hover:text-[#D4B88C]"
+          className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2 text-[10px] tracking-[0.22em] text-white/75 uppercase transition-colors hover:border-[#DDAEB7] hover:text-[#DDAEB7]"
         >
           <span>Lên đầu trang</span>
           <ArrowUp className="h-3.5 w-3.5" />
