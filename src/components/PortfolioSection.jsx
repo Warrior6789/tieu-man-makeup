@@ -40,7 +40,7 @@ export default function PortfolioSection() {
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div>
               <p className="text-[11px] font-medium tracking-[0.3em] text-[#B9838E] uppercase">
-                Lookbook 3D • @tieuman1011
+                Lookbook • @tieuman1011
               </p>
               <h2 className="mt-3 font-editorial text-4xl font-light text-[#231C1E] sm:text-5xl">
                 Bộ sưu tập <span className="italic text-[#A46B76]">thực tế</span>

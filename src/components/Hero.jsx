@@ -54,7 +54,7 @@ export default function Hero() {
                 href="#portfolio"
                 className="group inline-flex items-center gap-3 rounded-full bg-[#211A1D] px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#FDF9FA] uppercase transition-all duration-300 hover:bg-[#B9838E] hover:shadow-[0_14px_34px_rgba(185,131,142,0.35)]"
               >
-                <span>Xem bộ sưu tập 3D</span>
+                <span>Xem bộ sưu tập</span>
                 <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
 
@@ -170,7 +170,7 @@ export default function Hero() {
           <div className="h-10 w-[1px] overflow-hidden bg-[#EDDDE2]">
             <div className="h-full w-full bg-[#B9838E] animate-scroll-line" />
           </div>
-          <span>Di chuột lên ảnh để cảm nhận chiều sâu 3D</span>
+          <span>Cuộn để khám phá</span>
         </div>
       </div>
     </section>
