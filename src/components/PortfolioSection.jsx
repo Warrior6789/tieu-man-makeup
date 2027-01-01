@@ -10,14 +10,10 @@ export default function PortfolioSection() {
   const [activeSlide, setActiveSlide] = useState(0)
   const [lightboxIndex, setLightboxIndex] = useState(null)
 
-  // Drag / swipe physics for Awwwards-style tactile feel
+  // Drag / swipe physics for tactile feel
   const dragStartX = useRef(null)
   const [dragOffset, setDragOffset] = useState(0)
   const [isDragging, setIsDragging] = useState(false)
-
-  // Magnetic floating pill cursor on stage hover
-  const stageRef = useRef(null)
-  const [cursor, setCursor] = useState({ visible: false, x: 0, y: 0 })
 
   const filteredItems =
     activeCategory === 'Tất cả'
@@ -38,14 +34,6 @@ export default function PortfolioSection() {
   }
 
   const handlePointerMove = (e) => {
-    if (stageRef.current) {
-      const rect = stageRef.current.getBoundingClientRect()
-      setCursor({
-        visible: true,
-        x: e.clientX - rect.left,
-        y: e.clientY - rect.top,
-      })
-    }
     if (!isDragging || dragStartX.current === null) return
     const delta = e.clientX - dragStartX.current
     setDragOffset(Math.max(-180, Math.min(180, delta)))
@@ -117,32 +105,14 @@ export default function PortfolioSection() {
         {/* Interactive Drag + 3D Coverflow Exhibition Stage */}
         <div className="mt-14">
           <div
-            ref={stageRef}
             onPointerDown={handlePointerDown}
             onPointerMove={handlePointerMove}
             onPointerUp={handlePointerUp}
-            onPointerLeave={() => {
-              handlePointerUp()
-              setCursor((prev) => ({ ...prev, visible: false }))
-            }}
+            onPointerLeave={handlePointerUp}
             className={`perspective-1200 relative mx-auto flex h-[480px] sm:h-[550px] items-center justify-center select-none touch-pan-y ${
               isDragging ? 'cursor-grabbing' : 'cursor-grab'
             }`}
           >
-            {/* Magnetic floating editorial pill cursor (desktop) */}
-            <div
-              aria-hidden="true"
-              style={{
-                transform: `translate3d(${cursor.x - 36}px, ${cursor.y - 36}px, 0) scale(${
-                  cursor.visible ? (isDragging ? 0.88 : 1) : 0.6
-                })`,
-                opacity: cursor.visible ? 1 : 0,
-              }}
-              className="pointer-events-none absolute top-0 left-0 z-50 hidden h-[72px] w-[72px] items-center justify-center rounded-full border border-[#FDF9FA]/40 bg-[#211A1D]/75 text-[10px] font-medium tracking-[0.22em] text-[#FDF9FA] uppercase backdrop-blur-md transition-[opacity,transform] duration-150 ease-out md:flex"
-            >
-              {isDragging ? 'KÉO' : 'XEM'}
-            </div>
-
             {filteredItems.map((item, idx) => {
               let offset = idx - safeActive
               const total = filteredItems.length
