@@ -153,13 +153,6 @@ export default function Hero() {
           <div className="flex items-center gap-8 sm:gap-12">
             <div>
               <p className="font-editorial text-2xl font-medium text-[#231C1E] sm:text-3xl">
-                2<span className="text-[#B9838E]">+</span>
-              </p>
-              <p className="text-[10px] tracking-[0.16em] text-[#736469] uppercase">Năm nghề</p>
-            </div>
-            <div className="h-7 w-[1px] bg-[#EDDDE2]" />
-            <div>
-              <p className="font-editorial text-2xl font-medium text-[#231C1E] sm:text-3xl">
                 8.4K<span className="text-[#B9838E]">+</span>
               </p>
               <p className="text-[10px] tracking-[0.16em] text-[#736469] uppercase">
