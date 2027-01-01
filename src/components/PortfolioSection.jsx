@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { X, ChevronLeft, ChevronRight, ZoomIn } from 'lucide-react'
 import { PORTFOLIO_ITEMS } from '../data/atelierData'
 import { Reveal } from './ArtisticMotion'
@@ -9,6 +9,15 @@ export default function PortfolioSection() {
   const [activeCategory, setActiveCategory] = useState('Tất cả')
   const [activeSlide, setActiveSlide] = useState(0)
   const [lightboxIndex, setLightboxIndex] = useState(null)
+
+  // Drag / swipe physics for Awwwards-style tactile feel
+  const dragStartX = useRef(null)
+  const [dragOffset, setDragOffset] = useState(0)
+  const [isDragging, setIsDragging] = useState(false)
+
+  // Magnetic floating pill cursor on stage hover
+  const stageRef = useRef(null)
+  const [cursor, setCursor] = useState({ visible: false, x: 0, y: 0 })
 
   const filteredItems =
     activeCategory === 'Tất cả'
@@ -21,6 +30,38 @@ export default function PortfolioSection() {
     setActiveSlide((prev) => (prev <= 0 ? filteredItems.length - 1 : prev - 1))
   const nextSlide = () =>
     setActiveSlide((prev) => (prev >= filteredItems.length - 1 ? 0 : prev + 1))
+
+  const handlePointerDown = (e) => {
+    dragStartX.current = e.clientX
+    setIsDragging(true)
+    setDragOffset(0)
+  }
+
+  const handlePointerMove = (e) => {
+    if (stageRef.current) {
+      const rect = stageRef.current.getBoundingClientRect()
+      setCursor({
+        visible: true,
+        x: e.clientX - rect.left,
+        y: e.clientY - rect.top,
+      })
+    }
+    if (!isDragging || dragStartX.current === null) return
+    const delta = e.clientX - dragStartX.current
+    setDragOffset(Math.max(-180, Math.min(180, delta)))
+  }
+
+  const handlePointerUp = () => {
+    if (!isDragging) return
+    if (dragOffset > 55) {
+      prevSlide()
+    } else if (dragOffset < -55) {
+      nextSlide()
+    }
+    dragStartX.current = null
+    setIsDragging(false)
+    setDragOffset(0)
+  }
 
   const showPrevLightbox = (e) => {
     e.stopPropagation()
@@ -73,9 +114,35 @@ export default function PortfolioSection() {
           </div>
         </Reveal>
 
-        {/* Interactive 3D Coverflow Stage */}
+        {/* Interactive Drag + 3D Coverflow Exhibition Stage */}
         <div className="mt-14">
-          <div className="perspective-1200 relative mx-auto flex h-[470px] sm:h-[540px] items-center justify-center">
+          <div
+            ref={stageRef}
+            onPointerDown={handlePointerDown}
+            onPointerMove={handlePointerMove}
+            onPointerUp={handlePointerUp}
+            onPointerLeave={() => {
+              handlePointerUp()
+              setCursor((prev) => ({ ...prev, visible: false }))
+            }}
+            className={`perspective-1200 relative mx-auto flex h-[480px] sm:h-[550px] items-center justify-center select-none touch-pan-y ${
+              isDragging ? 'cursor-grabbing' : 'cursor-grab'
+            }`}
+          >
+            {/* Magnetic floating editorial pill cursor (desktop) */}
+            <div
+              aria-hidden="true"
+              style={{
+                transform: `translate3d(${cursor.x - 36}px, ${cursor.y - 36}px, 0) scale(${
+                  cursor.visible ? (isDragging ? 0.88 : 1) : 0.6
+                })`,
+                opacity: cursor.visible ? 1 : 0,
+              }}
+              className="pointer-events-none absolute top-0 left-0 z-50 hidden h-[72px] w-[72px] items-center justify-center rounded-full border border-[#FDF9FA]/40 bg-[#211A1D]/75 text-[10px] font-medium tracking-[0.22em] text-[#FDF9FA] uppercase backdrop-blur-md transition-[opacity,transform] duration-150 ease-out md:flex"
+            >
+              {isDragging ? 'KÉO' : 'XEM'}
+            </div>
+
             {filteredItems.map((item, idx) => {
               let offset = idx - safeActive
               const total = filteredItems.length
@@ -87,10 +154,11 @@ export default function PortfolioSection() {
               const isCenter = offset === 0
               const isVisible = Math.abs(offset) <= 2
 
-              const translateX = offset * 245
-              const translateZ = isCenter ? 70 : -Math.abs(offset) * 120
-              const rotateY = offset * -24
-              const scale = isCenter ? 1 : Math.max(0.76, 1 - Math.abs(offset) * 0.13)
+              const translateX = offset * 250 + dragOffset * 0.65
+              const translateZ = isCenter ? 75 : -Math.abs(offset) * 125
+              const dragSkew = dragOffset * 0.045
+              const rotateY = offset * -24 + dragSkew
+              const scale = isCenter ? 1 : Math.max(0.75, 1 - Math.abs(offset) * 0.13)
               const opacity = !isVisible
                 ? 0
                 : isCenter
@@ -100,25 +168,37 @@ export default function PortfolioSection() {
               return (
                 <div
                   key={item.id}
-                  onClick={() => (isCenter ? setLightboxIndex(idx) : setActiveSlide(idx))}
+                  onClick={() => {
+                    if (Math.abs(dragOffset) > 10) return
+                    if (isCenter) {
+                      setLightboxIndex(idx)
+                    } else {
+                      setActiveSlide(idx)
+                    }
+                  }}
                   style={{
                     transform: `translate3d(${translateX}px, 0, ${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`,
                     opacity,
                     zIndex: 30 - Math.abs(offset) * 5,
                     pointerEvents: isVisible ? 'auto' : 'none',
                   }}
-                  className="preserve-3d absolute w-[290px] sm:w-[340px] cursor-pointer transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                  className={`preserve-3d absolute w-[290px] sm:w-[345px] ${
+                    isDragging
+                      ? 'transition-none'
+                      : 'transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]'
+                  }`}
                 >
                   <div
                     className={`group relative aspect-[4/5] overflow-hidden rounded-[28px] bg-[#EDDDE2] transition-shadow duration-500 ${
                       isCenter
-                        ? 'ring-2 ring-[#B9838E]/50 shadow-[0_32px_70px_rgba(33,26,29,0.24)]'
+                        ? 'ring-2 ring-[#B9838E]/50 shadow-[0_36px_76px_rgba(33,26,29,0.24)]'
                         : 'shadow-[0_18px_40px_rgba(33,26,29,0.14)]'
                     }`}
                   >
                     <img
                       src={item.image}
                       alt={item.title}
+                      draggable={false}
                       className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#211A1D]/85 via-[#211A1D]/15 to-transparent" />
@@ -146,7 +226,7 @@ export default function PortfolioSection() {
             })}
           </div>
 
-          {/* 3D Carousel Controls */}
+          {/* Controls */}
           <div className="mt-6 flex items-center justify-center gap-5">
             <button
               type="button"
