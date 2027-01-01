@@ -19,7 +19,7 @@ export const SERVICES = [
     title: 'Cô Dâu Công Chúa',
     priceFrom: 'Từ 3.500.000đ',
     duration: '2.5 – 3 giờ',
-    image: '/images/hero-douyin-bridal.jpg',
+    image: '/images/hero-douyin-bridal.png',
     tagline:
       'Nền sứ căng bóng, má ửng hồng dâu ngọt ngào kết hợp voan cưới & phụ kiện ngọc trai.',
   },
@@ -30,7 +30,7 @@ export const SERVICES = [
     title: 'Cổ Điển & Kiêu Sa',
     priceFrom: 'Từ 900.000đ',
     duration: '90 phút',
-    image: '/images/style-vintage-sweet.jpg',
+    image: '/images/style-vintage-sweet.png',
     tagline:
       'Tóc sóng lơi cài hoa trắng, mi tách sợi búp bê và sắc môi berry trong trẻo cho mọi buổi tiệc.',
   },
@@ -41,7 +41,7 @@ export const SERVICES = [
     title: 'Cổ Trang & Kimono',
     priceFrom: 'Từ 1.200.000đ',
     duration: '2 giờ / Concept',
-    image: '/images/style-cotrang.jpg',
+    image: '/images/style-cotrang.png',
     tagline:
       'Hóa thân trọn vẹn cho concept Cổ Trang, Kimono với kiểu tóc bới công phu & mắt kẻ sắc nét.',
   },
@@ -53,7 +53,7 @@ export const PORTFOLIO_ITEMS = [
     title: 'Nhẹ Nhàng Nhưng Không Tầm Thường',
     category: 'Cô dâu Douyin',
     look: 'Nền sứ căng bóng • Má hồng dâu ngang mũi • Voan & ngọc trai',
-    image: '/images/hero-douyin-bridal.jpg',
+    image: '/images/hero-douyin-bridal.png',
     year: '2026',
   },
   {
@@ -61,7 +61,7 @@ export const PORTFOLIO_ITEMS = [
     title: 'Nàng Công Chúa Corset Ren',
     category: 'Cô dâu Douyin',
     look: 'Douyin Princess Glam • Mi búp bê • Môi hồng berry căng mọng',
-    image: '/images/style-princess-corset.jpg',
+    image: '/images/style-princess-corset.png',
     year: '2026',
   },
   {
@@ -69,7 +69,7 @@ export const PORTFOLIO_ITEMS = [
     title: 'Một Chút Cổ Điển, Một Chút Kiêu Sa',
     category: 'Cổ điển & Tiệc',
     look: 'Tóc sóng lơi cài hoa trắng • Má ửng dưới mắt • Ngọc trai cổ điển',
-    image: '/images/style-vintage-sweet.jpg',
+    image: '/images/style-vintage-sweet.png',
     year: '2026',
   },
   {
@@ -77,15 +77,15 @@ export const PORTFOLIO_ITEMS = [
     title: 'Hồng Nhan Cổ Trang',
     category: 'Cổ trang & Kimono',
     look: 'Tóc bới cài trâm ngọc • Eyeliner sắc mảnh • Môi đỏ đào ngọt',
-    image: '/images/style-cotrang.jpg',
+    image: '/images/style-cotrang.png',
     year: '2026',
   },
   {
     id: 'p5',
-    title: 'Sắc Hồng Kimono',
-    category: 'Cổ trang & Kimono',
-    look: 'Tone hồng phấn thanh khiết • Kanzashi hoa trắng • Nền mịn trong',
-    image: '/images/style-kimono.jpg',
+    title: 'Cô Dâu Ngọt Ngào',
+    category: 'Cô dâu Douyin',
+    look: 'Bộ ảnh 4 góc • Voan cưới trắng & ngọc trai thanh khiết',
+    image: '/images/style-bridal-collage.png',
     year: '2026',
   },
   {
@@ -93,7 +93,7 @@ export const PORTFOLIO_ITEMS = [
     title: 'Góc Mỹ Phẩm High-End',
     category: 'Cổ điển & Tiệc',
     look: '100% mỹ phẩm Dior, Chanel & bảng màu tuyển chọn của Tiểu Mẫn',
-    image: '/images/style-cosmetics.jpg',
+    image: '/images/style-cosmetics.png',
     year: '2026',
   },
 ]

@@ -113,7 +113,7 @@ export default function Hero() {
 
               {/* Main Arched Editorial Image with Silk Curtain Reveal */}
               <ImageReveal
-                src="/images/hero-douyin-bridal.jpg"
+                src="/images/hero-douyin-bridal.png"
                 alt="Tiểu Mẫn Makeup — Phong cách Cô Dâu Công Chúa Douyin trong suốt"
                 className="aspect-[4/5] rounded-t-[250px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_28px_68px_rgba(33,26,29,0.12)]"
                 imgClassName="hover:scale-105"

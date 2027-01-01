@@ -27,7 +27,7 @@ export default function AboutSection() {
           {/* High-End Kit Flatlay echoing @tieuman1011 avatar */}
           <div className="lg:col-span-5">
             <ImageReveal
-              src="/images/style-cosmetics.jpg"
+              src="/images/style-cosmetics.png"
               alt="Bộ mỹ phẩm High-End tuyển chọn của Tiểu Mẫn Makeup"
               className="aspect-[4/5] rounded-t-[200px] rounded-b-[28px] bg-[#EDDDE2] shadow-[0_24px_56px_rgba(33,26,29,0.09)]"
               imgClassName="hover:scale-105"
