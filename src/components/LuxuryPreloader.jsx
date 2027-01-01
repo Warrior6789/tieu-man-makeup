@@ -32,27 +32,27 @@ export function LuxuryPreloader() {
   return (
     <div
       aria-hidden="true"
-      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#211A1D] text-[#FDF9FA] transition-transform duration-[950ms] ease-[cubic-bezier(0.77,0,0.175,1)] ${
+      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#32343A] text-[#F2D28B] transition-transform duration-[950ms] ease-[cubic-bezier(0.77,0,0.175,1)] ${
         lifting ? '-translate-y-full' : 'translate-y-0'
       }`}
     >
       <div className="flex flex-col items-center">
-        <p className="text-[10px] tracking-[0.42em] text-[#DDAEB7] uppercase">
+        <p className="text-[10px] tracking-[0.42em] text-[#D5D4DA] uppercase">
           Makeup Artist • Long Khánh
         </p>
-        <h2 className="mt-3 font-editorial text-4xl font-light tracking-[0.28em] sm:text-6xl">
+        <h2 className="mt-3 font-editorial text-4xl font-light tracking-[0.28em] text-[#F2D28B] sm:text-6xl">
           TIỂU MẪN
         </h2>
 
-        {/* Hairline champagne progress bar */}
-        <div className="mt-8 h-[1px] w-48 overflow-hidden bg-white/15 sm:w-64">
+        {/* Hairline gold progress bar */}
+        <div className="mt-8 h-[1px] w-48 overflow-hidden bg-white/12 sm:w-64">
           <div
             style={{ width: `${progress}%` }}
-            className="h-full bg-gradient-to-r from-[#B9838E] via-[#F3D3DA] to-[#B9838E] transition-[width] duration-75 ease-out"
+            className="h-full bg-gradient-to-r from-[#B68C3E] via-[#FFF2C6] to-[#D4AF63] transition-[width] duration-75 ease-out"
           />
         </div>
 
-        <span className="mt-3 font-editorial text-sm tracking-[0.24em] text-[#DDAEB7]/80">
+        <span className="mt-3 font-editorial text-sm tracking-[0.24em] text-[#F2D28B]/80">
           {String(progress).padStart(2, '0')}%
         </span>
       </div>
@@ -78,7 +78,7 @@ export function ScrollProgressBar() {
     <div aria-hidden="true" className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2px]">
       <div
         style={{ width: `${percent}%` }}
-        className="h-full bg-gradient-to-r from-[#B9838E] via-[#E5B8C1] to-[#A46B76] transition-[width] duration-100 ease-out"
+        className="h-full bg-gradient-to-r from-[#B68C3E] via-[#F7E3B0] to-[#D4AF63] transition-[width] duration-100 ease-out"
       />
     </div>
   )

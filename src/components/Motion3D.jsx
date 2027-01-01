@@ -6,7 +6,7 @@ export function Tilt3D({
   maxTilt = 10,
   scale = 1.02,
   glare = true,
-  glareColor = 'rgba(255, 240, 244, 0.34)',
+  glareColor = 'rgba(247, 227, 176, 0.22)',
 }) {
   const ref = useRef(null)
   const [transform, setTransform] = useState(

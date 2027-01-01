@@ -4,21 +4,20 @@
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
 
-  --color-ivory: #FDF9FA;
-  --color-sand: #F7EBEE;
-  --color-linen: #EDDDE2;
-  --color-obsidian: #211A1D;
-  --color-charcoal: #231C1E;
-  --color-taupe: #736469;
-  --color-champagne: #B9838E;
-  --color-champagne-light: #DDAEB7;
+  --color-ash: #42444A;
+  --color-ash-soft: #4D5057;
+  --color-ash-card: #323338;
+  --color-ash-deep: #32343A;
+  --color-gold: #F2D28B;
+  --color-gold-rich: #D4AF63;
+  --color-gold-light: #F7E3B0;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: var(--color-ivory);
-    color: var(--color-charcoal);
+    background-color: var(--color-ash);
+    color: #F3EFE6;
   }
 
   h1, h2, h3, .font-editorial {
@@ -39,35 +38,35 @@
   backface-visibility: hidden;
 }
 
-/* Sculpted 3D Glossy Pearl */
+/* Sculpted 3D Brushed Gold & Silver-Ash Orbs */
 .pearl-3d {
   border-radius: 9999px;
   background: radial-gradient(
-    circle at 32% 28%,
-    #ffffff 0%,
-    #fdf3f6 28%,
-    #ebd0d8 64%,
-    #c697a3 100%
+    circle at 30% 26%,
+    #fff7df 0%,
+    #f0d491 34%,
+    #c69b49 72%,
+    #6e5423 100%
   );
   box-shadow:
-    inset -6px -8px 14px rgba(138, 86, 98, 0.25),
-    inset 4px 4px 10px rgba(255, 255, 255, 0.95),
-    0 18px 34px rgba(33, 26, 29, 0.14);
+    inset -6px -8px 14px rgba(52, 38, 12, 0.45),
+    inset 4px 4px 10px rgba(255, 248, 224, 0.8),
+    0 20px 38px rgba(0, 0, 0, 0.35);
 }
 
 .pearl-3d-gold {
   border-radius: 9999px;
   background: radial-gradient(
-    circle at 30% 26%,
-    #fff9f2 0%,
-    #f5dec8 35%,
-    #d6a88f 72%,
-    #9f6d60 100%
+    circle at 32% 28%,
+    #fff9e8 0%,
+    #F2D28B 36%,
+    #b68c3e 72%,
+    #58421a 100%
   );
   box-shadow:
-    inset -6px -8px 14px rgba(105, 62, 54, 0.28),
-    inset 4px 4px 10px rgba(255, 255, 255, 0.85),
-    0 18px 34px rgba(33, 26, 29, 0.16);
+    inset -6px -8px 14px rgba(45, 32, 10, 0.48),
+    inset 4px 4px 10px rgba(255, 250, 232, 0.85),
+    0 20px 40px rgba(0, 0, 0, 0.4);
 }
 
 /* Marquee */
@@ -194,7 +193,7 @@
   animation: scrollPulse 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
 }
 
-/* Subtle rose-champagne shimmer */
+/* Luminous Metallic Gold Shimmer */
 @keyframes subtleShimmer {
   0% {
     background-position: -200% center;
@@ -207,17 +206,17 @@
 .shimmer-gold {
   background: linear-gradient(
     90deg,
-    #A46B76 0%,
-    #D69EA9 45%,
-    #F3D3DA 50%,
-    #D69EA9 55%,
-    #A46B76 100%
+    #C69B49 0%,
+    #F2D28B 42%,
+    #FFF2C6 50%,
+    #F2D28B 58%,
+    #C69B49 100%
   );
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: subtleShimmer 6s linear infinite;
+  animation: subtleShimmer 5.5s linear infinite;
 }
 
 /* Custom subtle scrollbar */
@@ -225,14 +224,14 @@
   width: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #FDF9FA;
+  background: #42444A;
 }
 ::-webkit-scrollbar-thumb {
-  background: #DEC4CB;
+  background: #4A4B53;
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #B9838E;
+  background: #D4AF63;
 }
 
 @media (prefers-reduced-motion: reduce) {

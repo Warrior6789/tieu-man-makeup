@@ -13,7 +13,7 @@ import { LuxuryPreloader, ScrollProgressBar } from './components/LuxuryPreloader
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-[#FDF9FA] text-[#231C1E]">
+    <div className="relative min-h-screen bg-[#42444A] text-[#F3EFE6]">
       <LuxuryPreloader />
       <ScrollProgressBar />
       <CursorAura />
