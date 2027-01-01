@@ -3,10 +3,7 @@ import { X, ChevronLeft, ChevronRight, ZoomIn, ArrowUpRight } from 'lucide-react
 import { PORTFOLIO_ITEMS } from '../data/atelierData'
 import { Reveal } from './ArtisticMotion'
 
-const CATEGORIES = ['Tất cả', 'Cô dâu', 'Cổ điển & Tiệc', 'Cổ trang & Concept']
-
 export default function PortfolioSection() {
-  const [activeCategory, setActiveCategory] = useState('Tất cả')
   const [activeSlide, setActiveSlide] = useState(0)
   const [lightboxIndex, setLightboxIndex] = useState(null)
 
@@ -15,10 +12,7 @@ export default function PortfolioSection() {
   const [dragOffset, setDragOffset] = useState(0)
   const [isDragging, setIsDragging] = useState(false)
 
-  const filteredItems =
-    activeCategory === 'Tất cả'
-      ? PORTFOLIO_ITEMS
-      : PORTFOLIO_ITEMS.filter((item) => item.category === activeCategory)
+  const filteredItems = PORTFOLIO_ITEMS
 
   const safeActive = Math.min(activeSlide, Math.max(filteredItems.length - 1, 0))
 
@@ -64,41 +58,15 @@ export default function PortfolioSection() {
   return (
     <section id="portfolio" className="overflow-hidden bg-[#FDF9FA] py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        {/* Header + Filter */}
+        {/* Header */}
         <Reveal>
-          <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-            <div>
-              <p className="text-[11px] font-medium tracking-[0.3em] text-[#B9838E] uppercase">
-                Lookbook • @tieuman1011
-              </p>
-              <h2 className="mt-3 font-editorial text-4xl font-light text-[#231C1E] sm:text-5xl">
-                Bộ sưu tập <span className="italic text-[#A46B76]">thực tế</span>
-              </h2>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-2.5">
-              {CATEGORIES.map((category) => {
-                const active = activeCategory === category
-                return (
-                  <button
-                    key={category}
-                    type="button"
-                    onClick={() => {
-                      setActiveCategory(category)
-                      setActiveSlide(0)
-                      setLightboxIndex(null)
-                    }}
-                    className={`rounded-full px-4 py-2 text-xs tracking-[0.14em] uppercase transition-all duration-300 cursor-pointer ${
-                      active
-                        ? 'bg-[#211A1D] text-[#FDF9FA] border border-[#211A1D] shadow-sm'
-                        : 'border border-[#EDDDE2] bg-transparent text-[#736469] hover:border-[#B9838E] hover:text-[#231C1E]'
-                    }`}
-                  >
-                    {category}
-                  </button>
-                )
-              })}
-            </div>
+          <div className="text-center">
+            <p className="text-[11px] font-medium tracking-[0.3em] text-[#B9838E] uppercase">
+              Lookbook • @tieuman1011
+            </p>
+            <h2 className="mt-3 font-editorial text-4xl font-light text-[#231C1E] sm:text-5xl">
+              Bộ sưu tập <span className="italic text-[#A46B76]">thực tế</span>
+            </h2>
           </div>
         </Reveal>
 
