@@ -16,8 +16,8 @@ export const SERVICES = [
     id: 'bridal',
     number: '01',
     subtitle: 'DOUYIN BRIDAL',
-    title: 'Cô Dâu Công Chúa',
-    priceFrom: 'Từ 3.500.000đ',
+    title: 'Cô Dâu Lễ Cưới & Gia Tiên',
+    priceFrom: 'Từ 1.500.000đ',
     duration: '2.5 – 3 giờ',
     image: '/images/hero-douyin-bridal.png',
     tagline:
@@ -27,23 +27,23 @@ export const SERVICES = [
     id: 'vintage',
     number: '02',
     subtitle: 'VINTAGE & PARTY',
-    title: 'Cổ Điển & Kiêu Sa',
-    priceFrom: 'Từ 900.000đ',
+    title: 'Dạm Ngõ & Cô Sui',
+    priceFrom: 'Từ 500.000đ',
     duration: '90 phút',
     image: '/images/style-vintage-sweet.png',
     tagline:
-      'Tóc sóng lơi cài hoa trắng, mi tách sợi búp bê và sắc môi berry trong trẻo cho mọi buổi tiệc.',
+      'Tóc sóng lơi cài hoa trắng, mi tách sợi búp bê và sắc môi berry trong trẻo, thanh lịch.',
   },
   {
     id: 'concept',
     number: '03',
-    subtitle: 'CONCEPT SHOOT',
-    title: 'Cổ Trang & Kimono',
-    priceFrom: 'Từ 1.200.000đ',
+    subtitle: 'CONCEPT & CHỤP HÌNH',
+    title: 'Chụp Hình & Cổ Trang',
+    priceFrom: 'Từ 1.000.000đ',
     duration: '2 giờ / Concept',
     image: '/images/style-cotrang.png',
     tagline:
-      'Hóa thân trọn vẹn cho concept Cổ Trang, Kimono với kiểu tóc bới công phu & mắt kẻ sắc nét.',
+      'Cô dâu chụp hình ngoại cảnh, concept Cổ Trang với kiểu tóc bới công phu & mắt kẻ sắc nét.',
   },
 ]
 
@@ -98,50 +98,49 @@ export const PORTFOLIO_ITEMS = [
   },
 ]
 
-export const PRICING_PACKAGES = [
+export const WEDDING_PRICING_MAIN = [
   {
-    id: 'party',
-    name: 'Sweet Party',
-    label: 'Dự tiệc & Chụp ảnh',
-    price: '900.000',
-    unit: 'VNĐ / Lượt',
-    featured: false,
-    features: [
-      'Trang điểm tone Douyin / Cổ điển trong trẻo',
-      'Tạo kiểu tóc sóng lơi, búi ngọt hoặc cài hoa',
-      'Mi tách sợi búp bê & nhũ bắt sáng mắt',
-      '100% mỹ phẩm chính hãng an toàn cho da',
-    ],
+    name: 'Cô Dâu lễ cưới, lễ gia tiên',
+    inStudio: '1.500.000đ',
+    atHome: '1.800.000đ',
+    highlight: true,
   },
   {
-    id: 'bridal-classic',
-    name: 'Princess Bridal',
-    label: 'Cô dâu Công chúa',
-    badge: 'Style đặc trưng',
-    price: '3.500.000',
-    unit: 'VNĐ / Lễ',
-    featured: true,
-    features: [
-      'Nền sứ căng mịn bền đẹp suốt cả buổi lễ',
-      'Tone má hồng dâu & môi căng mọng chuẩn Douyin',
-      'Làm tóc cô dâu + cài voan, ngọc trai & kẹp hoa',
-      'Chăm sóc cấp ẩm da kỹ lưỡng trước khi makeup',
-      'Tặng son dặm & giấy thấm dầu mang theo tiệc',
-    ],
+    name: 'Cô Dâu lễ Nhà Thờ',
+    inStudio: '1.200.000đ',
+    atHome: '1.400.000đ',
+    highlight: false,
   },
   {
-    id: 'concept',
-    name: 'Concept Couture',
-    label: 'Cổ trang & Kimono',
-    price: '1.200.000',
-    unit: 'VNĐ / Concept',
-    featured: false,
-    features: [
-      'Thiết kế layout riêng theo trang phục Cổ trang / Kimono',
-      'Làm tóc bới công phu, cài trâm & phụ kiện đồng bộ',
-      'Kẻ mắt phượng / má ửng đào chuẩn ảnh nghệ thuật',
-      'Hỗ trợ chỉnh layout nhẹ xuyên suốt buổi chụp',
-    ],
+    name: 'Cô Dâu chụp hình',
+    inStudio: '1.000.000đ',
+    atHome: '1.200.000đ',
+    highlight: false,
+  },
+  {
+    name: 'Cô Dâu dạm ngõ',
+    inStudio: '500.000đ',
+    atHome: '550.000đ',
+    highlight: false,
+  },
+]
+
+export const WEDDING_PRICING_TAKECARE = {
+  name: 'Takecare Cô dâu',
+  price: '1.000.000đ',
+  desc: 'Theo sát dặm nền, chỉnh tóc & giữ lớp trang điểm hoàn hảo suốt buổi tiệc',
+}
+
+export const WEDDING_PRICING_ADDONS = [
+  {
+    name: 'Make-up thử cho cô dâu',
+    inStudio: '500.000đ',
+    atHome: '500.000đ',
+  },
+  {
+    name: 'Makeup cô sui',
+    inStudio: '500.000đ',
+    atHome: '500.000đ',
   },
 ]
 
