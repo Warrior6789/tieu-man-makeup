@@ -17,8 +17,8 @@ const CONTACT_ITEMS = [
   },
   {
     icon: MapPin,
-    label: 'Khu vực di chuyển',
-    value: 'Tiền Giang • TP. HCM & Đi tỉnh',
+    label: 'Khu vực',
+    value: 'Long Khánh, Đồng Nai',
     href: null,
   },
   {
