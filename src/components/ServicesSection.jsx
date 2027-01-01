@@ -2,7 +2,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { SERVICES } from '../data/atelierData'
 import { Reveal, ImageReveal } from './ArtisticMotion'
 
-export default function ServicesSection({ onSelectService }) {
+export default function ServicesSection() {
   return (
     <section id="services" className="bg-[#F2ECE1]/65 py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -56,14 +56,14 @@ export default function ServicesSection({ onSelectService }) {
                     {service.tagline}
                   </p>
 
-                  <div className="mt-auto pt-6">
-                    <button
-                      onClick={() => onSelectService(service.title)}
-                      className="group/btn flex w-full items-center justify-between rounded-full border border-[#1C1917]/20 px-6 py-3.5 text-xs font-medium tracking-[0.18em] text-[#1C1917] uppercase transition-all duration-300 hover:border-[#141210] hover:bg-[#141210] hover:text-[#FAF7F2] cursor-pointer"
+                  <div className="mt-auto pt-5">
+                    <a
+                      href="#portfolio"
+                      className="group/btn inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.18em] text-[#1C1917] uppercase transition-colors hover:text-[#9C7B4F]"
                     >
-                      <span>Đặt lịch</span>
-                      <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
-                    </button>
+                      <span>Xem hình ảnh thực tế</span>
+                      <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                    </a>
                   </div>
                 </div>
               </article>

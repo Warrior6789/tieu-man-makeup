@@ -9,7 +9,7 @@ const NAV_LINKS = [
   { label: 'Cảm nhận', href: '#testimonials' },
 ]
 
-export default function Navbar({ onBookClick }) {
+export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
 
@@ -54,15 +54,15 @@ export default function Navbar({ onBookClick }) {
             ))}
           </nav>
 
-          {/* Desktop CTA */}
+          {/* Desktop Contact CTA */}
           <div className="hidden md:flex items-center gap-4">
-            <button
-              onClick={() => onBookClick()}
-              className="group inline-flex items-center gap-2 rounded-full border border-[#1C1917] bg-[#1C1917] px-6 py-2.5 text-xs font-medium tracking-[0.18em] text-[#FAF7F2] uppercase transition-all duration-300 hover:border-[#B89768] hover:bg-[#B89768] cursor-pointer"
+            <a
+              href="#contact"
+              className="group inline-flex items-center gap-2 rounded-full border border-[#1C1917] bg-[#1C1917] px-6 py-2.5 text-xs font-medium tracking-[0.18em] text-[#FAF7F2] uppercase transition-all duration-300 hover:border-[#B89768] hover:bg-[#B89768]"
             >
-              <span>Đặt lịch</span>
+              <span>Liên hệ</span>
               <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </button>
+            </a>
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -118,16 +118,14 @@ export default function Navbar({ onBookClick }) {
           </nav>
 
           <div className="border-t border-white/10 pt-6">
-            <button
-              onClick={() => {
-                setMobileOpen(false)
-                onBookClick()
-              }}
-              className="flex w-full items-center justify-center gap-2 rounded-full bg-[#B89768] py-4 text-xs font-medium tracking-[0.22em] text-[#141210] uppercase cursor-pointer"
+            <a
+              href="#contact"
+              onClick={handleLinkClick}
+              className="flex w-full items-center justify-center gap-2 rounded-full bg-[#B89768] py-4 text-xs font-medium tracking-[0.22em] text-[#141210] uppercase"
             >
-              Đặt lịch tư vấn ngay
+              Thông tin liên hệ
               <ArrowUpRight className="h-4 w-4" />
-            </button>
+            </a>
             <p className="mt-4 text-center text-xs text-white/50">
               Quận 3, TP. Hồ Chí Minh • 0908 686 248
             </p>

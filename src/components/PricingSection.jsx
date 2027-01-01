@@ -1,8 +1,8 @@
-import { Check, ArrowUpRight, Sparkles } from 'lucide-react'
+import { Check, Sparkles } from 'lucide-react'
 import { PRICING_PACKAGES } from '../data/atelierData'
 import { Reveal } from './ArtisticMotion'
 
-export default function PricingSection({ onSelectPackage }) {
+export default function PricingSection() {
   return (
     <section id="pricing" className="bg-[#F2ECE1]/70 py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -10,7 +10,7 @@ export default function PricingSection({ onSelectPackage }) {
         <Reveal>
           <div className="mx-auto max-w-xl text-center">
             <p className="text-[11px] font-medium tracking-[0.3em] text-[#B89768] uppercase">
-              Bảng giá dịch vụ
+              Bảng giá tham khảo
             </p>
             <h2 className="mt-3 font-editorial text-4xl font-light text-[#1C1917] sm:text-5xl">
               Gói <span className="italic text-[#9C7B4F]">Tiêu chuẩn &amp; VIP</span>
@@ -73,21 +73,6 @@ export default function PricingSection({ onSelectPackage }) {
                     </li>
                   ))}
                 </ul>
-
-                <div className="mt-auto pt-9">
-                  <button
-                    type="button"
-                    onClick={() => onSelectPackage(`${pkg.name} (${pkg.label})`)}
-                    className={`group flex w-full items-center justify-center gap-2 rounded-full py-4 text-xs font-medium tracking-[0.2em] uppercase transition-all duration-300 cursor-pointer ${
-                      pkg.featured
-                        ? 'bg-[#B89768] text-[#141210] hover:bg-[#D4B88C]'
-                        : 'border border-[#1C1917] bg-transparent text-[#1C1917] hover:bg-[#141210] hover:text-[#FAF7F2]'
-                    }`}
-                  >
-                    <span>Giữ lịch gói này</span>
-                    <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </button>
-                </div>
               </div>
             </Reveal>
           ))}

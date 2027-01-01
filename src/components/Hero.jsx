@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
-import { ArrowDownRight, Sparkles, CalendarCheck } from 'lucide-react'
+import { ArrowDownRight, Sparkles } from 'lucide-react'
 import { ImageReveal, RotatingSeal } from './ArtisticMotion'
 
-export default function Hero({ onBookClick }) {
+export default function Hero() {
   const [scrollY, setScrollY] = useState(0)
 
   useEffect(() => {
@@ -46,19 +46,19 @@ export default function Hero({ onBookClick }) {
 
             {/* Primary & Secondary CTAs */}
             <div className="animate-hero-4 mt-9 flex flex-wrap items-center gap-4">
-              <button
-                onClick={() => onBookClick()}
-                className="group inline-flex items-center gap-3 rounded-full bg-[#141210] px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#FAF7F2] uppercase transition-all duration-300 hover:bg-[#B89768] hover:shadow-[0_14px_34px_rgba(184,151,104,0.32)] cursor-pointer"
-              >
-                <span>Đặt lịch tư vấn</span>
-                <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
-              </button>
-
               <a
                 href="#portfolio"
+                className="group inline-flex items-center gap-3 rounded-full bg-[#141210] px-8 py-4 text-xs font-medium tracking-[0.2em] text-[#FAF7F2] uppercase transition-all duration-300 hover:bg-[#B89768] hover:shadow-[0_14px_34px_rgba(184,151,104,0.32)]"
+              >
+                <span>Xem bộ sưu tập</span>
+                <ArrowDownRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
+              </a>
+
+              <a
+                href="#contact"
                 className="inline-flex items-center gap-2 rounded-full border border-[#1C1917]/20 px-7 py-4 text-xs font-medium tracking-[0.2em] text-[#1C1917] uppercase transition-all duration-300 hover:border-[#B89768] hover:text-[#9C7B4F]"
               >
-                Xem Lookbook
+                Liên hệ
               </a>
             </div>
 
@@ -118,21 +118,21 @@ export default function Hero({ onBookClick }) {
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#141210]/25 via-transparent to-transparent" />
               </ImageReveal>
 
-              {/* Floating Availability Glass Card */}
+              {/* Floating Editorial Signature Card */}
               <div
                 style={{ transform: `translate3d(0, ${parallaxBadge}px, 0)` }}
                 className="absolute -bottom-6 left-4 right-4 sm:right-auto sm:-left-10 sm:w-72 rounded-2xl border border-[#E8DFD1] bg-[#FAF7F2]/92 p-4 backdrop-blur-md shadow-[0_16px_38px_rgba(20,18,16,0.1)]"
               >
                 <div className="flex items-center gap-3.5">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#141210] text-[#D4B88C]">
-                    <CalendarCheck className="h-4 w-4" />
+                    <Sparkles className="h-4 w-4" />
                   </div>
                   <div>
                     <p className="text-[10px] font-medium tracking-[0.2em] text-[#B89768] uppercase">
-                      Mùa cưới 2026
+                      Signature Look
                     </p>
                     <p className="mt-0.5 text-xs text-[#1C1917]">
-                      Đang mở lịch giữ chỗ cuối tuần
+                      Nền trong suốt • Thanh lịch tự nhiên
                     </p>
                   </div>
                 </div>
