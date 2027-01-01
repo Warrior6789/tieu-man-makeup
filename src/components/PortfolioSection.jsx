@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { X, ChevronLeft, ChevronRight, ZoomIn } from 'lucide-react'
+import { X, ChevronLeft, ChevronRight, ZoomIn, ArrowUpRight } from 'lucide-react'
 import { PORTFOLIO_ITEMS } from '../data/atelierData'
 import { Reveal } from './ArtisticMotion'
 
@@ -322,6 +322,17 @@ export default function PortfolioSection() {
               <p className="mt-1 text-xs text-white/70">
                 {filteredItems[lightboxIndex].look}
               </p>
+              {filteredItems[lightboxIndex].tiktokUrl && (
+                <a
+                  href={filteredItems[lightboxIndex].tiktokUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-4 inline-flex items-center gap-2 rounded-full border border-[#DDAEB7]/45 bg-white/10 px-5 py-2 text-[11px] font-medium tracking-[0.16em] text-[#FDF9FA] uppercase backdrop-blur-sm transition-colors hover:bg-[#B9838E] hover:border-[#B9838E] hover:text-[#211A1D]"
+                >
+                  <span>Xem bài gốc trên TikTok</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+              )}
             </div>
           </div>
         </div>

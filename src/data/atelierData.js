@@ -54,6 +54,7 @@ export const PORTFOLIO_ITEMS = [
     category: 'Cô dâu',
     look: 'Nền sứ căng bóng • Má hồng dâu ngang mũi • Voan & ngọc trai',
     image: '/images/hero-douyin-bridal.png',
+    tiktokUrl: 'https://www.tiktok.com/@tieuman1011/video/7688589354075245845',
     year: '2026',
   },
   {
@@ -62,6 +63,7 @@ export const PORTFOLIO_ITEMS = [
     category: 'Cô dâu',
     look: 'Tone công chúa ngọt ngào • Mi búp bê • Môi hồng berry căng mọng',
     image: '/images/style-princess-corset.png',
+    tiktokUrl: 'https://www.tiktok.com/@tieuman1011/video/7697565194075131157',
     year: '2026',
   },
   {
@@ -70,6 +72,7 @@ export const PORTFOLIO_ITEMS = [
     category: 'Cổ điển & Tiệc',
     look: 'Tóc sóng lơi cài hoa trắng • Má ửng dưới mắt • Ngọc trai cổ điển',
     image: '/images/style-vintage-sweet.png',
+    tiktokUrl: 'https://www.tiktok.com/@tieuman1011/photo/7681911912480689428',
     year: '2026',
   },
   {
@@ -78,6 +81,7 @@ export const PORTFOLIO_ITEMS = [
     category: 'Cổ trang & Concept',
     look: 'Tóc bới cài trâm ngọc • Eyeliner sắc mảnh • Môi đỏ đào ngọt',
     image: '/images/style-cotrang.png',
+    tiktokUrl: 'https://www.tiktok.com/@tieuman1011/video/7712821429804207381',
     year: '2026',
   },
   {
@@ -86,6 +90,7 @@ export const PORTFOLIO_ITEMS = [
     category: 'Cô dâu',
     look: 'Bộ ảnh 4 góc • Voan cưới trắng & ngọc trai thanh khiết',
     image: '/images/style-bridal-collage.png',
+    tiktokUrl: 'https://www.tiktok.com/@tieuman1011/photo/7692267946445491476',
     year: '2026',
   },
   {
@@ -94,6 +99,7 @@ export const PORTFOLIO_ITEMS = [
     category: 'Cổ điển & Tiệc',
     look: '100% mỹ phẩm Dior, Chanel & bảng màu tuyển chọn của Tiểu Mẫn',
     image: '/images/style-cosmetics.png',
+    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
     year: '2026',
   },
 ]

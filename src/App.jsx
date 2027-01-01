@@ -5,9 +5,11 @@ import AboutSection from './components/AboutSection'
 import ServicesSection from './components/ServicesSection'
 import PortfolioSection from './components/PortfolioSection'
 import PricingSection from './components/PricingSection'
+import FaqSection from './components/FaqSection'
 import ProcessAndTestimonials from './components/ProcessAndTestimonials'
 import ContactSection from './components/ContactSection'
 import Footer from './components/Footer'
+import FloatingDock from './components/FloatingDock'
 import { CursorAura } from './components/ArtisticMotion'
 import { LuxuryPreloader, ScrollProgressBar } from './components/LuxuryPreloader'
 
@@ -25,10 +27,12 @@ export default function App() {
         <ServicesSection />
         <PortfolioSection />
         <PricingSection />
+        <FaqSection />
         <ProcessAndTestimonials />
         <ContactSection />
       </main>
       <Footer />
+      <FloatingDock />
     </div>
   )
 }
