@@ -1,14 +1,12 @@
 export const LUXURY_BRANDS = [
-  'DIOR BACKSTAGE',
-  'CHANEL BEAUTY',
-  'YSL BEAUTY',
-  'CHARLOTTE TILBURY',
-  'NARS COSMETICS',
-  'HOURGLASS',
-  'GIORGIO ARMANI',
-  'CLE DE PEAU',
-  'FLOWER KNOWS',
-  'JILL STUART',
+  'TIỂU MẪN MAKEUP',
+  'CÔ DÂU GIA TIÊN',
+  'LỄ NHÀ THỜ',
+  'DẠM NGÕ',
+  'CHỤP HÌNH CƯỚI',
+  'DỰ TIỆC & CỔ ĐIỂN',
+  'CONCEPT CỔ TRANG',
+  'MAKEUP TẬN NƠI LONG KHÁNH',
 ]
 
 export const SERVICES = [
