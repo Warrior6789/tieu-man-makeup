@@ -90,24 +90,24 @@ export default function Hero() {
                 maxTilt={9}
                 scale={1.015}
                 glare={false}
-                className="relative rounded-[32px]"
+                className="relative rounded-t-[250px] rounded-b-[28px]"
               >
-                {/* Z-Layer 1: Offset champagne frame */}
+                {/* Z-Layer 1: Offset champagne arch frame */}
                 <div
                   aria-hidden="true"
                   style={{ transform: 'translateZ(-18px)' }}
-                  className="absolute -inset-3 translate-x-3 translate-y-3 rounded-[36px] border border-[#C9A456]/45 hidden sm:block"
+                  className="absolute -inset-3 translate-x-3 translate-y-3 rounded-t-[260px] rounded-b-[32px] border border-[#C9A456]/45 hidden sm:block"
                 />
 
-                {/* Z-Layer 2: Main Editorial Image (full hair & headpiece visible) */}
+                {/* Z-Layer 2: Main Arched Editorial Image */}
                 <div
                   style={{ transform: 'translateZ(20px)' }}
-                  className="relative overflow-hidden rounded-[32px] bg-[#F4F1EC] shadow-[0_32px_72px_rgba(31,30,28,0.12)]"
+                  className="relative overflow-hidden rounded-t-[250px] rounded-b-[28px] bg-[#F4F1EC] shadow-[0_32px_72px_rgba(31,30,28,0.12)]"
                 >
                   <ImageReveal
                     src="/images/hero-bride.jpg"
                     alt="Tiểu Mẫn Makeup — Cô dâu voan ngọc trai trong trẻo"
-                    className="aspect-[3/4]"
+                    className="aspect-[4/5]"
                     imgClassName="object-top hover:scale-105"
                   >
                     <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1F1E1C]/18 via-transparent to-transparent" />
