@@ -249,7 +249,7 @@ export default function PricingSection() {
                             Dự tiệc • Chụp ảnh • Concept
                           </p>
                           <p className="mt-0.5 text-[11px] font-light text-[#D5D4DA]">
-                            Cổ trang, Kimono, sinh nhật &amp; sự kiện
+                            Dự tiệc, sinh nhật, sự kiện &amp; chụp ảnh cá nhân
                           </p>
                         </div>
                         <span className="rounded-full border border-[#D4AF63]/45 bg-[#4D5057] px-3.5 py-1.5 text-[10px] font-medium tracking-[0.14em] text-[#F2D28B] uppercase whitespace-nowrap">

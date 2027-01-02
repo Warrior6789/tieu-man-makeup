@@ -24,8 +24,8 @@ export default function ServicesSection() {
           </div>
         </Reveal>
 
-        {/* 3 Interactive 3D Editorial Cards */}
-        <div className="mt-14 grid gap-8 lg:grid-cols-3">
+        {/* 2 Interactive 3D Editorial Cards */}
+        <div className="mx-auto mt-14 grid max-w-4xl gap-8 md:grid-cols-2">
           {SERVICES.map((service, i) => (
             <Reveal key={service.id} delay={i * 130}>
               <Tilt3D

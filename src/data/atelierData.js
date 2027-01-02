@@ -5,7 +5,6 @@ export const LUXURY_BRANDS = [
   'DẠM NGÕ',
   'CHỤP HÌNH CƯỚI',
   'DỰ TIỆC & CỔ ĐIỂN',
-  'CONCEPT CỔ TRANG',
   'MAKEUP TẬN NƠI LONG KHÁNH',
 ]
 
@@ -31,17 +30,6 @@ export const SERVICES = [
     image: '/images/style-vintage-sweet.png',
     tagline:
       'Tóc sóng lơi cài hoa trắng, mi tách sợi búp bê và sắc môi berry trong trẻo, thanh lịch.',
-  },
-  {
-    id: 'concept',
-    number: '03',
-    subtitle: 'CONCEPT & CHỤP HÌNH',
-    title: 'Chụp Hình & Cổ Trang',
-    priceFrom: 'Từ 1.000.000đ',
-    duration: '2 giờ / Concept',
-    image: '/images/style-cotrang.png',
-    tagline:
-      'Cô dâu chụp hình ngoại cảnh, concept Cổ Trang với kiểu tóc bới công phu & mắt kẻ sắc nét.',
   },
 ]
 
@@ -71,15 +59,6 @@ export const PORTFOLIO_ITEMS = [
     look: 'Tóc sóng lơi cài hoa trắng • Má ửng dưới mắt • Ngọc trai cổ điển',
     image: '/images/style-vintage-sweet.png',
     tiktokUrl: 'https://www.tiktok.com/@tieuman1011/photo/7681911912480689428',
-    year: '2026',
-  },
-  {
-    id: 'p4',
-    title: 'Hồng Nhan Cổ Trang',
-    category: 'Cổ trang & Concept',
-    look: 'Tóc bới cài trâm ngọc • Eyeliner sắc mảnh • Môi đỏ đào ngọt',
-    image: '/images/style-cotrang.png',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011/video/7712821429804207381',
     year: '2026',
   },
   {
@@ -152,7 +131,7 @@ export const PROCESS_STEPS = [
   {
     step: '01',
     title: 'Chọn Tone',
-    desc: 'Trao đổi concept: ngọt ngào trong trẻo, cổ điển hay cổ trang.',
+    desc: 'Trao đổi phong cách: ngọt ngào trong trẻo hay cổ điển kiêu sa.',
   },
   {
     step: '02',
@@ -191,9 +170,9 @@ export const TESTIMONIALS = [
   {
     id: 't3',
     quote:
-      'Bới tóc cổ trang và makeup Kimono siêu có tâm, đồ makeup toàn Dior với hãng xịn nên lên da mướt lắm luôn.',
+      'Làm tóc và makeup cô dâu siêu có tâm, đồ makeup toàn Dior với hãng xịn nên lên da mướt lắm luôn.',
     author: 'Khánh Vy',
-    role: 'Concept Cổ Trang & Kimono',
-    service: 'Concept Couture',
+    role: 'Cô dâu lễ Nhà Thờ',
+    service: 'Bridal Makeup',
   },
 ]
