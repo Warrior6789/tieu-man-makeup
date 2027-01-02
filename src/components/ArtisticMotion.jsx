@@ -65,7 +65,7 @@ export function ImageReveal({
       <div
         aria-hidden="true"
         style={{ transitionDelay: `${delay}ms` }}
-        className={`pointer-events-none absolute inset-0 bg-[#4D5057] transition-transform duration-[1100ms] ease-[cubic-bezier(0.77,0,0.175,1)] ${
+        className={`pointer-events-none absolute inset-0 bg-[#F4F1EC] transition-transform duration-[1100ms] ease-[cubic-bezier(0.77,0,0.175,1)] ${
           visible ? '-translate-y-full' : 'translate-y-0'
         }`}
       />
@@ -80,7 +80,7 @@ export function RotatingSeal({ className = '' }) {
       aria-hidden="true"
       className={`pointer-events-none select-none flex items-center justify-center ${className}`}
     >
-      <div className="relative flex h-28 w-28 items-center justify-center rounded-full border border-[#D4AF63]/45 bg-[#42444A]/85 backdrop-blur-md shadow-[0_12px_30px_rgba(0,0,0,0.35)]">
+      <div className="relative flex h-28 w-28 items-center justify-center rounded-full border border-[#C9A456]/40 bg-white/85 backdrop-blur-md shadow-[0_10px_28px_rgba(31,30,28,0.08)]">
         <svg viewBox="0 0 120 120" className="h-24 w-24 animate-spin-slow">
           <defs>
             <path
@@ -89,7 +89,7 @@ export function RotatingSeal({ className = '' }) {
             />
           </defs>
           <text
-            fill="#F2D28B"
+            fill="#A8833B"
             fontSize="8.2"
             fontWeight="500"
             letterSpacing="3.3"
@@ -99,7 +99,7 @@ export function RotatingSeal({ className = '' }) {
             </textPath>
           </text>
         </svg>
-        <span className="absolute font-editorial text-lg italic text-[#F2D28B]">✦</span>
+        <span className="absolute font-editorial text-lg italic text-[#B8934A]">✦</span>
       </div>
     </div>
   )
@@ -144,7 +144,7 @@ export function CursorAura() {
     <div
       ref={auraRef}
       aria-hidden="true"
-      className="pointer-events-none fixed top-0 left-0 z-30 hidden h-[380px] w-[380px] rounded-full bg-[radial-gradient(circle,rgba(229,197,122,0.12)_0%,rgba(229,197,122,0)_70%)] md:block"
+      className="pointer-events-none fixed top-0 left-0 z-30 hidden h-[360px] w-[360px] rounded-full bg-[radial-gradient(circle,rgba(201,164,86,0.12)_0%,rgba(201,164,86,0)_70%)] md:block"
     />
   )
 }
