@@ -4,6 +4,7 @@ import BrandsStrip from './components/BrandsStrip'
 import AboutSection from './components/AboutSection'
 import ServicesSection from './components/ServicesSection'
 import PortfolioSection from './components/PortfolioSection'
+import VideoReelSection from './components/VideoReelSection'
 import PricingSection from './components/PricingSection'
 import ProcessAndTestimonials from './components/ProcessAndTestimonials'
 import ContactSection from './components/ContactSection'
@@ -24,6 +25,7 @@ export default function App() {
         <AboutSection />
         <ServicesSection />
         <PortfolioSection />
+        <VideoReelSection />
         <PricingSection />
         <ProcessAndTestimonials />
         <ContactSection />
