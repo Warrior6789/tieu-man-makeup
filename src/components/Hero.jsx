@@ -105,8 +105,8 @@ export default function Hero() {
                   className="relative overflow-hidden rounded-t-[250px] rounded-b-[28px] bg-[#F4F1EC] shadow-[0_32px_72px_rgba(31,30,28,0.12)]"
                 >
                   <ImageReveal
-                    src="/images/hero-douyin-bridal.png"
-                    alt="Tiểu Mẫn Makeup — Phong cách trang điểm Cô Dâu trong suốt ngọt ngào"
+                    src="/images/hero-bride.jpg"
+                    alt="Tiểu Mẫn Makeup — Cô dâu voan ngọc trai trong trẻo"
                     className="aspect-[4/5]"
                     imgClassName="hover:scale-105"
                   >

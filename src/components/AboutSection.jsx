@@ -33,8 +33,8 @@ export default function AboutSection() {
               className="rounded-t-[200px] rounded-b-[28px]"
             >
               <ImageReveal
-                src="/images/style-cosmetics.png"
-                alt="Bộ mỹ phẩm High-End tuyển chọn của Tiểu Mẫn Makeup"
+                src="/images/about-mua-working.jpg"
+                alt="Tiểu Mẫn đang tỉ mỉ trang điểm cho khách hàng"
                 className="aspect-[4/5] rounded-t-[200px] rounded-b-[28px] bg-[#F4F1EC] shadow-[0_24px_56px_rgba(31,30,28,0.08)]"
                 imgClassName="hover:scale-105"
               />

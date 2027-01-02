@@ -162,41 +162,60 @@ export default function PortfolioSection() {
             })}
           </div>
 
-          {/* Controls */}
-          <div className="mt-6 flex items-center justify-center gap-5">
-            <button
-              type="button"
-              aria-label="Mẫu trước"
-              onClick={prevSlide}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-[#E9E4DC] bg-white text-[#1F1E1C] shadow-xs transition-all hover:border-[#A8833B] hover:bg-[#1F1E1C] hover:text-[#FCFBFA] cursor-pointer"
-            >
-              <ChevronLeft className="h-5 w-5" />
-            </button>
+          {/* Controls + Easy-to-Browse Mini Thumbnail Strip */}
+          <div className="mt-7 flex flex-col items-center gap-4">
+            <div className="flex items-center justify-center gap-4">
+              <button
+                type="button"
+                aria-label="Mẫu trước"
+                onClick={prevSlide}
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#E9E4DC] bg-white text-[#1F1E1C] shadow-xs transition-all hover:border-[#A8833B] hover:bg-[#1F1E1C] hover:text-[#FCFBFA] cursor-pointer"
+              >
+                <ChevronLeft className="h-4 w-4" />
+              </button>
 
-            <div className="flex items-center gap-2">
-              {filteredItems.map((item, idx) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  aria-label={`Xem mẫu ${idx + 1}`}
-                  onClick={() => setActiveSlide(idx)}
-                  className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                    idx === safeActive
-                      ? 'w-8 bg-[#A8833B]'
-                      : 'w-2 bg-[#DDD6CA] hover:bg-[#C9A456]/70'
-                  }`}
-                />
-              ))}
+              <span className="font-editorial text-base tracking-[0.18em] text-[#6E6A63]">
+                <strong className="font-medium text-[#1F1E1C]">
+                  {String(safeActive + 1).padStart(2, '0')}
+                </strong>{' '}
+                / {String(filteredItems.length).padStart(2, '0')}
+              </span>
+
+              <button
+                type="button"
+                aria-label="Mẫu tiếp theo"
+                onClick={nextSlide}
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#E9E4DC] bg-white text-[#1F1E1C] shadow-xs transition-all hover:border-[#A8833B] hover:bg-[#1F1E1C] hover:text-[#FCFBFA] cursor-pointer"
+              >
+                <ChevronRight className="h-4 w-4" />
+              </button>
             </div>
 
-            <button
-              type="button"
-              aria-label="Mẫu tiếp theo"
-              onClick={nextSlide}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-[#E9E4DC] bg-white text-[#1F1E1C] shadow-xs transition-all hover:border-[#A8833B] hover:bg-[#1F1E1C] hover:text-[#FCFBFA] cursor-pointer"
-            >
-              <ChevronRight className="h-5 w-5" />
-            </button>
+            {/* Thumbnail Strip for 1-click browsing */}
+            <div className="flex max-w-full items-center gap-2 overflow-x-auto px-2 py-1">
+              {filteredItems.map((item, idx) => {
+                const isActive = idx === safeActive
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    aria-label={`Xem ${item.title}`}
+                    onClick={() => setActiveSlide(idx)}
+                    className={`relative h-14 w-11 shrink-0 overflow-hidden rounded-xl transition-all duration-300 cursor-pointer ${
+                      isActive
+                        ? 'scale-105 ring-2 ring-[#A8833B] opacity-100 shadow-md'
+                        : 'opacity-45 hover:opacity-85'
+                    }`}
+                  >
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      className="h-full w-full object-cover"
+                    />
+                  </button>
+                )
+              })}
+            </div>
           </div>
         </div>
       </div>
