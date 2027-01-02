@@ -135,7 +135,7 @@ export default function PortfolioSection() {
                       src={item.image}
                       alt={item.title}
                       draggable={false}
-                      className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                      className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#1F1E1C]/82 via-[#1F1E1C]/15 to-transparent" />
 

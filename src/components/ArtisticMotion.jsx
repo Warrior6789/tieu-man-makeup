@@ -57,7 +57,7 @@ export function ImageReveal({
         src={src}
         alt={alt}
         style={{ transitionDelay: `${delay}ms` }}
-        className={`h-full w-full object-cover object-center transition-all duration-[1300ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+        className={`h-full w-full object-cover object-top transition-all duration-[1300ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
           visible ? 'scale-100 opacity-100' : 'scale-110 opacity-0'
         } ${imgClassName}`}
       />
@@ -90,12 +90,12 @@ export function RotatingSeal({ className = '' }) {
           </defs>
           <text
             fill="#A8833B"
-            fontSize="8.2"
+            fontSize="7.6"
             fontWeight="500"
-            letterSpacing="3.3"
+            letterSpacing="2.3"
           >
             <textPath href="#atelierCirclePath" startOffset="0%">
-              TIỂU MẪN MAKEUP • BRIDAL &amp; CONCEPT •
+              TIỂU MẪN MAKEUP • BRIDAL &amp; PARTY •
             </textPath>
           </text>
         </svg>
