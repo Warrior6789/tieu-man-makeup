@@ -7,12 +7,12 @@ export default function Footer() {
         <div className="text-center sm:text-left">
           <p className="font-editorial text-xl tracking-[0.24em] text-[#1F1E1C]">TIỂU MẪN</p>
           <p className="mt-1 text-[10px] tracking-[0.32em] text-[#A8833B] uppercase">
-            Makeup • Bridal &amp; Party
+            Trang điểm Cô dâu &amp; Dự tiệc
           </p>
         </div>
 
         <p className="text-xs font-light text-[#6E6A63]">
-          © {new Date().getFullYear()} Tiểu Mẫn Makeup. All rights reserved.
+          © {new Date().getFullYear()} Tiểu Mẫn Makeup. Bảo lưu mọi quyền.
         </p>
 
         <a

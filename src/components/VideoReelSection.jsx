@@ -7,7 +7,7 @@ const BEAUTY_FILMS = [
   {
     id: 'film-2',
     number: '01',
-    tag: 'BEAUTY REEL',
+    tag: 'CẬN CẢNH',
     title: 'Vẻ Đẹp Ngọt Ngào',
     subtitle: 'Tỉ mỉ từng sợi mi & sắc môi',
     src: '/videos/reel-2.mp4',
@@ -16,7 +16,7 @@ const BEAUTY_FILMS = [
   {
     id: 'film-3',
     number: '02',
-    tag: 'BEHIND THE GLOW',
+    tag: 'BIẾN HÌNH',
     title: 'Khoảnh Khắc Tỏa Sáng',
     subtitle: 'Biến hình thực tế trước & sau makeup',
     src: '/videos/reel-3.mp4',
@@ -129,7 +129,7 @@ export default function VideoReelSection() {
         <Reveal>
           <div className="flex flex-col items-center text-center">
             <p className="text-[11px] font-medium tracking-[0.3em] text-[#A8833B] uppercase">
-              Beauty Film • Chuyển động thực tế
+              Video thực tế • Chuyển động tự nhiên
             </p>
             <h2 className="mt-3 font-editorial text-4xl font-light text-[#1F1E1C] sm:text-5xl">
               Cận cảnh <span className="italic text-[#A8833B]">lớp nền &amp; ánh nhìn</span>

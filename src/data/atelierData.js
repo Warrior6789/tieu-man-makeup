@@ -12,7 +12,7 @@ export const SERVICES = [
   {
     id: 'bridal',
     number: '01',
-    subtitle: 'BRIDAL MAKEUP',
+    subtitle: 'CÔ DÂU',
     title: 'Cô Dâu Lễ Cưới & Gia Tiên',
     priceFrom: 'Từ 1.500.000đ',
     duration: '2.5 – 3 giờ',
@@ -34,7 +34,7 @@ export const SERVICES = [
   {
     id: 'party',
     number: '03',
-    subtitle: 'EVENT & PHOTOSHOOT',
+    subtitle: 'DỰ TIỆC & CHỤP HÌNH',
     title: 'Dự Tiệc & Chụp Hình',
     priceFrom: 'Từ 1.000.000đ',
     duration: '90 – 120 phút',

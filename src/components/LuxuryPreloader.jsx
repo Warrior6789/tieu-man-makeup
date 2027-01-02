@@ -38,7 +38,7 @@ export function LuxuryPreloader() {
     >
       <div className="flex flex-col items-center">
         <p className="text-[10px] tracking-[0.42em] text-[#A8833B] uppercase">
-          Makeup Artist • Long Khánh
+          Trang điểm tận nơi • Long Khánh
         </p>
         <h2 className="mt-3 font-editorial text-4xl font-light tracking-[0.28em] text-[#1F1E1C] sm:text-6xl">
           TIỂU MẪN

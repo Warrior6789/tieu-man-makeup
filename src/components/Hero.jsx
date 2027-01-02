@@ -46,7 +46,7 @@ export default function Hero() {
           <div className="relative z-20 lg:col-span-6">
             <div className="animate-hero-1 inline-flex items-center gap-2.5 rounded-full border border-[#C9A456]/35 bg-white/85 px-4 py-1.5 text-[10px] font-medium tracking-[0.26em] text-[#967330] uppercase shadow-[0_2px_12px_rgba(31,30,28,0.03)]">
               <Sparkles className="h-3 w-3 text-[#B8934A]" />
-              <span>Freelance Makeup Artist • Long Khánh</span>
+              <span>Trang điểm tận nơi • Long Khánh</span>
             </div>
 
             <h1 className="animate-hero-2 mt-7 font-editorial text-5xl leading-[1.01] font-light tracking-[-0.015em] text-[#1F1E1C] sm:text-6xl lg:text-[78px] xl:text-[84px]">
@@ -133,7 +133,7 @@ export default function Hero() {
                     </div>
                     <div>
                       <p className="text-[10px] font-medium tracking-[0.2em] text-[#A8833B] uppercase">
-                        Signature Look
+                        Phong cách nổi bật
                       </p>
                       <p className="mt-0.5 text-xs text-[#1F1E1C]">
                         Nền sứ trong veo • Mi búp bê ngọt ngào
@@ -164,7 +164,9 @@ export default function Hero() {
               <p className="font-editorial text-2xl font-medium text-[#1F1E1C] sm:text-3xl">
                 100<span className="text-[#A8833B]">%</span>
               </p>
-              <p className="text-[10px] tracking-[0.16em] text-[#6E6A63] uppercase">High-End</p>
+              <p className="text-[10px] tracking-[0.16em] text-[#6E6A63] uppercase">
+                Mỹ phẩm cao cấp
+              </p>
             </div>
           </div>
 

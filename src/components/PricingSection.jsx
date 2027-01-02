@@ -84,7 +84,7 @@ export default function PricingSection() {
                   <div className="flex items-center justify-between border-b border-[#EFECE6] pb-5">
                     <div>
                       <p className="text-[10px] font-medium tracking-[0.26em] text-[#A8833B] uppercase">
-                        01 • Bridal Menu
+                        01 • Tiệc cưới &amp; Cô dâu
                       </p>
                       <h3 className="mt-1 font-editorial text-3xl font-light text-[#1F1E1C]">
                         Trang điểm Cô dâu
@@ -155,7 +155,7 @@ export default function PricingSection() {
                 <div className="relative mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#EFECE6] pt-5 text-xs font-light text-[#6E6A63]">
                   <span className="inline-flex items-center gap-1.5">
                     <Check className="h-3.5 w-3.5 text-[#A8833B]" />
-                    100% mỹ phẩm High-End
+                    100% mỹ phẩm cao cấp
                   </span>
                   <span className="inline-flex items-center gap-1.5">
                     <Check className="h-3.5 w-3.5 text-[#A8833B]" />

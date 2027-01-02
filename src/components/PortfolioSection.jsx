@@ -72,7 +72,7 @@ export default function PortfolioSection() {
         <Reveal>
           <div className="text-center">
             <p className="text-[11px] font-medium tracking-[0.3em] text-[#A8833B] uppercase">
-              Lookbook • @tieuman1011
+              Bộ sưu tập • @tieuman1011
             </p>
             <h2 className="mt-3 font-editorial text-4xl font-light text-[#1F1E1C] sm:text-5xl">
               Bộ sưu tập <span className="italic text-[#A8833B]">thực tế</span>

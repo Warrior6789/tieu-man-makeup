@@ -48,7 +48,7 @@ export default function ContactSection() {
         <Reveal>
           <div className="text-center">
             <p className="text-[11px] font-medium tracking-[0.3em] text-[#A8833B] uppercase">
-              Freelance Makeup Artist
+              Trang điểm tận nơi
             </p>
             <h2 className="mt-4 font-editorial text-4xl leading-tight font-light text-[#1F1E1C] sm:text-5xl lg:text-6xl">
               Kết nối cùng{' '}

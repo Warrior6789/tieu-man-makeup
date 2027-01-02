@@ -15,7 +15,7 @@ const PILLARS = [
   },
   {
     icon: ShieldCheck,
-    title: '100% High-End',
+    title: '100% Mỹ phẩm cao cấp',
     desc: 'Dior, Chanel, YSL & bảng màu chính hãng tuyển chọn.',
   },
 ]
