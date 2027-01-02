@@ -5,7 +5,7 @@ import { Tilt3D } from './Motion3D'
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="bg-[#F4F1EC]/75 py-24 lg:py-32">
+    <section id="services" className="border-t border-[#E9E4DC] bg-[#FCFBFA] py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Section Header */}
         <Reveal>

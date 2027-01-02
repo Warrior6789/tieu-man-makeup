@@ -131,7 +131,7 @@ export default function VideoReelSection() {
   return (
     <section
       id="films"
-      className="border-t border-[#E9E4DC] bg-[#FCFBFA] py-24 lg:py-32"
+      className="bg-[#F4F1EC]/75 py-24 lg:py-32"
     >
       <div className="mx-auto max-w-6xl px-6 lg:px-10">
         {/* Section Header */}

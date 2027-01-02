@@ -23,9 +23,9 @@ export default function App() {
         <Hero />
         <BrandsStrip />
         <AboutSection />
-        <ServicesSection />
-        <PortfolioSection />
         <VideoReelSection />
+        <PortfolioSection />
+        <ServicesSection />
         <PricingSection />
         <ProcessAndTestimonials />
         <ContactSection />
