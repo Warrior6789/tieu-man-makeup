@@ -27,9 +27,9 @@ export const SERVICES = [
     title: 'Dạm Ngõ & Cô Sui',
     priceFrom: 'Từ 500.000đ',
     duration: '90 phút',
-    image: '/images/service-orchid-braid.jpg',
+    image: '/images/service-cosui.jpg',
     tagline:
-      'Phong cách trong trẻo, tóc tết cài hoa thanh lịch, tôn nét dịu dàng và tươi tắn tự nhiên.',
+      'Phong cách sang trọng, trẻ trung và tự nhiên cho mẹ cô dâu, cô sui và lễ dạm ngõ.',
   },
   {
     id: 'party',

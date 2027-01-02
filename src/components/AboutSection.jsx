@@ -39,12 +39,6 @@ export default function AboutSection() {
                 imgClassName="hover:scale-105"
               />
             </Tilt3D>
-            <Reveal delay={180}>
-              <div className="mt-4 flex items-center justify-between border-t border-[#E9E4DC] pt-3 text-[11px] tracking-[0.18em] text-[#6E6A63] uppercase">
-                <span>Tiểu Mẫn — Freelance MUA</span>
-                <span className="text-[#A8833B]">Est. 2024</span>
-              </div>
-            </Reveal>
           </div>
 
           {/* Poetic Minimal Editorial Copy */}
