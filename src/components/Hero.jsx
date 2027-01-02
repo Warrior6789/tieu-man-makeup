@@ -26,7 +26,7 @@ export default function Hero() {
         style={{ transform: `translate3d(-${watermarkShift}px, 0, 0)` }}
         className="pointer-events-none absolute top-1/2 left-0 -translate-y-1/2 whitespace-nowrap font-editorial text-[22vw] leading-none font-light tracking-[0.06em] text-[#C9A456]/[0.055] select-none transition-transform duration-150 ease-out"
       >
-        TIỂU MẪN MAKEUP
+        NGUYỄN MẪN MAKEUP
       </div>
 
       {/* Ambient slowly breathing soft silk & champagne orbs */}
@@ -106,7 +106,7 @@ export default function Hero() {
                 >
                   <ImageReveal
                     src="/images/hero-bride.jpg"
-                    alt="Tiểu Mẫn Makeup — Cô dâu voan ngọc trai trong trẻo"
+                    alt="Nguyễn Mẫn Makeup — Cô dâu voan ngọc trai trong trẻo"
                     className="aspect-[4/5]"
                     imgClassName="object-top hover:scale-105"
                   >

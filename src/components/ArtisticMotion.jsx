@@ -95,7 +95,7 @@ export function RotatingSeal({ className = '' }) {
             letterSpacing="2.3"
           >
             <textPath href="#atelierCirclePath" startOffset="0%">
-              TIỂU MẪN MAKEUP • CÔ DÂU &amp; DỰ TIỆC •
+              NGUYỄN MẪN MAKEUP • CÔ DÂU &amp; DỰ TIỆC •
             </textPath>
           </text>
         </svg>

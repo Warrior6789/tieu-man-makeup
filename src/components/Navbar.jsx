@@ -34,7 +34,7 @@ export default function Navbar() {
           {/* Brand Wordmark */}
           <a href="#" className="group flex flex-col leading-none">
             <span className="font-editorial text-2xl font-medium tracking-[0.22em] text-[#1F1E1C] sm:text-[26px]">
-              TIỂU MẪN
+              NGUYỄN MẪN
             </span>
             <span className="mt-1 text-[9px] font-medium tracking-[0.36em] text-[#A8833B] uppercase">
               Makeup
@@ -87,7 +87,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between">
             <div className="flex flex-col leading-none">
               <span className="font-editorial text-2xl tracking-[0.22em] text-[#1F1E1C]">
-                TIỂU MẪN
+                NGUYỄN MẪN
               </span>
               <span className="mt-1 text-[9px] tracking-[0.36em] text-[#A8833B] uppercase">
                 Makeup

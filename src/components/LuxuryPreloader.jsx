@@ -41,7 +41,7 @@ export function LuxuryPreloader() {
           Trang điểm tận nơi • Long Khánh
         </p>
         <h2 className="mt-3 font-editorial text-4xl font-light tracking-[0.28em] text-[#1F1E1C] sm:text-6xl">
-          TIỂU MẪN
+          NGUYỄN MẪN
         </h2>
 
         {/* Hairline champagne progress bar */}

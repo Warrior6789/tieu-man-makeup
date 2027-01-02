@@ -5,7 +5,7 @@ export default function BrandsStrip() {
 
   return (
     <section
-      aria-label="Các dịch vụ nổi bật tại Tiểu Mẫn Makeup"
+      aria-label="Các dịch vụ nổi bật tại Nguyễn Mẫn Makeup"
       className="overflow-hidden border-y border-[#E9E4DC] bg-[#F4F1EC]/80 py-5"
     >
       <div className="animate-marquee items-center">

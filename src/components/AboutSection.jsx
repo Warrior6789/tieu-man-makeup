@@ -34,7 +34,7 @@ export default function AboutSection() {
             >
               <ImageReveal
                 src="/images/about-mua-working.jpg"
-                alt="Tiểu Mẫn đang tỉ mỉ trang điểm cho khách hàng"
+                alt="Nguyễn Mẫn đang tỉ mỉ trang điểm cho khách hàng"
                 className="aspect-[4/5] rounded-t-[200px] rounded-b-[28px] bg-[#F4F1EC] shadow-[0_24px_56px_rgba(31,30,28,0.08)]"
                 imgClassName="hover:scale-105"
               />
@@ -45,7 +45,7 @@ export default function AboutSection() {
           <div className="lg:col-span-7">
             <Reveal>
               <p className="text-[11px] font-medium tracking-[0.3em] text-[#A8833B] uppercase">
-                Dấu ấn Tiểu Mẫn
+                Dấu ấn Nguyễn Mẫn
               </p>
               <h2 className="mt-4 font-editorial text-4xl leading-[1.1] font-light text-[#1F1E1C] sm:text-5xl">
                 Một chút cổ điển,{' '}

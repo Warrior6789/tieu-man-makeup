@@ -52,7 +52,7 @@ export default function ContactSection() {
             </p>
             <h2 className="mt-4 font-editorial text-4xl leading-tight font-light text-[#1F1E1C] sm:text-5xl lg:text-6xl">
               Kết nối cùng{' '}
-              <span className="shimmer-gold italic">Tiểu Mẫn Makeup</span>
+              <span className="shimmer-gold italic">Nguyễn Mẫn Makeup</span>
             </h2>
             <p className="mx-auto mt-4 max-w-md text-sm font-light text-[#6E6A63]">
               Xem thêm các mẫu cô dâu, cổ điển kiêu sa và nhắn tin trực tiếp qua TikTok khi bạn cần

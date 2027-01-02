@@ -27,7 +27,7 @@ export default function PricingSection() {
         <Reveal>
           <div className="flex flex-col items-center text-center">
             <p className="text-[11px] font-medium tracking-[0.3em] text-[#A8833B] uppercase">
-              Tiểu Mẫn Makeup • Minh bạch
+              Nguyễn Mẫn Makeup • Minh bạch
             </p>
             <h2 className="mt-3 font-editorial text-4xl font-light text-[#1F1E1C] sm:text-5xl">
               Bảng giá <span className="italic text-[#A8833B]">dịch vụ</span>

@@ -1,5 +1,5 @@
 export const LUXURY_BRANDS = [
-  'TIỂU MẪN MAKEUP',
+  'NGUYỄN MẪN MAKEUP',
   'CÔ DÂU GIA TIÊN',
   'LỄ NHÀ THỜ',
   'DẠM NGÕ',
@@ -154,7 +154,7 @@ export const TESTIMONIALS = [
   {
     id: 't2',
     quote:
-      'Mê nhất kiểu tóc sóng lơi cài hoa trắng với đôi mắt lấp lánh Tiểu Mẫn làm cho mình. Chụp góc nào cũng thấy ngọt ngào và kiêu sa.',
+      'Mê nhất kiểu tóc sóng lơi cài hoa trắng với đôi mắt lấp lánh Nguyễn Mẫn làm cho mình. Chụp góc nào cũng thấy ngọt ngào và kiêu sa.',
     author: 'Bảo Trân',
     role: 'Chụp ảnh Vintage',
     service: 'Sweet Party',
