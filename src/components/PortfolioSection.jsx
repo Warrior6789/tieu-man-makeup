@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { X, ChevronLeft, ChevronRight, ZoomIn, ArrowUpRight } from 'lucide-react'
 import { PORTFOLIO_ITEMS } from '../data/atelierData'
 import { Reveal } from './ArtisticMotion'
@@ -13,6 +13,18 @@ export default function PortfolioSection() {
 
   const filteredItems = PORTFOLIO_ITEMS
   const safeActive = Math.min(activeSlide, Math.max(filteredItems.length - 1, 0))
+  const thumbRefs = useRef([])
+
+  useEffect(() => {
+    const activeThumb = thumbRefs.current[safeActive]
+    if (activeThumb) {
+      activeThumb.scrollIntoView({
+        behavior: 'smooth',
+        inline: 'center',
+        block: 'nearest',
+      })
+    }
+  }, [safeActive])
 
   const prevSlide = () =>
     setActiveSlide((prev) => (prev <= 0 ? filteredItems.length - 1 : prev - 1))
@@ -89,6 +101,7 @@ export default function PortfolioSection() {
 
               const isCenter = offset === 0
               const isVisible = Math.abs(offset) <= 2
+              if (!isVisible) return null
 
               const translateX = offset * 250 + dragOffset * 0.65
               const translateZ = isCenter ? 75 : -Math.abs(offset) * 125
@@ -198,6 +211,9 @@ export default function PortfolioSection() {
                 return (
                   <button
                     key={item.id}
+                    ref={(el) => {
+                      thumbRefs.current[idx] = el
+                    }}
                     type="button"
                     aria-label={`Xem ${item.title}`}
                     onClick={() => setActiveSlide(idx)}
@@ -210,7 +226,8 @@ export default function PortfolioSection() {
                     <img
                       src={item.image}
                       alt={item.title}
-                      className="h-full w-full object-cover"
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top"
                     />
                   </button>
                 )

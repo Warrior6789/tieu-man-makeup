@@ -44,98 +44,34 @@ export const SERVICES = [
   },
 ]
 
-export const PORTFOLIO_ITEMS = [
-  {
-    id: 'p1',
-    title: 'Cô Dâu Voan Ngọc Trai',
-    category: 'Cô dâu',
-    look: 'Nền sứ căng bóng • Voan trắng & ngọc trai thanh khiết',
-    image: '/images/hero-bride.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p2',
-    title: 'Vòng Hoa Ngọc Trai',
-    category: 'Cô dâu',
-    look: 'Tóc sóng lơi cài hoa trắng • Tone hồng đào dịu dàng',
-    image: '/images/service-bride-pearl.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p3',
-    title: 'Công Chúa Voan Ren',
-    category: 'Cô dâu',
-    look: 'Corset ren trắng • Mi tách sợi long lanh • Môi hồng mọng',
-    image: '/images/look-pink-veil.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p4',
-    title: 'Tiểu Thư Mũ Hoa',
-    category: 'Chụp hình',
-    look: 'Cổ điển quý phái • Chuỗi ngọc trai & mũ lưới thủ công',
-    image: '/images/look-pearl-hat.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p5',
-    title: 'Tóc Tết Hoa Lan Trắng',
-    category: 'Dạm ngõ & Tiệc',
-    look: 'Má ửng hồng ngọt ngào • Tóc tết bồng bềnh cài hoa lan',
-    image: '/images/service-orchid-braid.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p6',
-    title: 'Nàng Thơ Hoa Cúc Hồng',
-    category: 'Chụp hình',
-    look: 'Tóc xoăn bồng bềnh • Cài hoa tươi & nền sáng trong veo',
-    image: '/images/look-floral-dream.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p7',
-    title: 'Búi Cao Thanh Lịch',
-    category: 'Dự tiệc',
-    look: 'Tóc búi cao xoăn nhẹ • Tông mắt mơ màng & môi đất trầm',
-    image: '/images/look-bun-glam.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p8',
-    title: 'Đêm Tiệc Quyến Rũ',
-    category: 'Dự tiệc',
-    look: 'Môi đỏ nhung nổi bật • Tóc búi rối hiện đại cho tiệc tối',
-    image: '/images/service-red-party.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p9',
-    title: 'Ngọt Ngào Tự Nhiên',
-    category: 'Dự tiệc',
-    look: 'Mắt long lanh mi dưới • Má hồng phấn trẻ trung',
-    image: '/images/look-sweet-everyday.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
-  {
-    id: 'p10',
-    title: 'Sắc Đỏ Nghệ Thuật',
-    category: 'Chụp hình',
-    look: 'Tạo hình nổi bật cho bộ ảnh studio & thời trang',
-    image: '/images/look-red-flower.jpg',
-    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
-    year: '2026',
-  },
+const GALLERY_META = [
+  { max: 4, category: 'Cô dâu', title: 'Cô Dâu Voan Ngọc Trai', look: 'Nền sứ căng bóng • Voan trắng & ngọc trai thanh khiết' },
+  { max: 12, category: 'Cô dâu', title: 'Vòng Hoa Ngọc Trai', look: 'Tóc sóng lơi cài hoa trắng • Tone hồng đào dịu dàng' },
+  { max: 16, category: 'Chụp hình', title: 'Nàng Thơ Hoa Cúc Hồng', look: 'Tóc xoăn bồng bềnh • Cài hoa tươi & nền sáng trong veo' },
+  { max: 23, category: 'Dạm ngõ & Tiệc', title: 'Tóc Tết Hoa Lan Trắng', look: 'Má ửng hồng ngọt ngào • Tóc tết bồng bềnh cài hoa lan' },
+  { max: 35, category: 'Dự tiệc', title: 'Ngọt Ngào Tự Nhiên', look: 'Mắt long lanh mi dưới • Má hồng phấn trẻ trung' },
+  { max: 39, category: 'Dự tiệc', title: 'Búi Cao Thanh Lịch', look: 'Tóc búi cao xoăn nhẹ • Tông mắt mơ màng & môi đất trầm' },
+  { max: 45, category: 'Chụp hình', title: 'Tiểu Thư Mũ Hoa', look: 'Cổ điển quý phái • Chuỗi ngọc trai & mũ lưới thủ công' },
+  { max: 53, category: 'Chụp hình', title: 'Sắc Đỏ Nghệ Thuật', look: 'Tạo hình nổi bật cho bộ ảnh studio & thời trang' },
+  { max: 59, category: 'Cô dâu', title: 'Công Chúa Voan Ren', look: 'Corset ren trắng • Mi tách sợi long lanh • Môi hồng mọng' },
+  { max: 65, category: 'Dự tiệc', title: 'Đêm Tiệc Quyến Rũ', look: 'Môi đỏ nhung nổi bật • Tóc búi rối hiện đại cho tiệc tối' },
+  { max: 69, category: 'Chụp hình', title: 'Sắc Đỏ Quạt Lụa', look: 'Điểm nhấn sắc đỏ rực rỡ & eyeliner sắc mảnh' },
 ]
+
+export const PORTFOLIO_ITEMS = Array.from({ length: 69 }, (_, idx) => {
+  const num = idx + 1
+  const pad = String(num).padStart(2, '0')
+  const meta = GALLERY_META.find((m) => num <= m.max) || GALLERY_META[0]
+  return {
+    id: `p${num}`,
+    title: meta.title,
+    category: meta.category,
+    look: meta.look,
+    image: `/images/gallery/look-${pad}.jpg`,
+    tiktokUrl: 'https://www.tiktok.com/@tieuman1011',
+    year: '2026',
+  }
+})
 
 export const WEDDING_PRICING_MAIN = [
   {

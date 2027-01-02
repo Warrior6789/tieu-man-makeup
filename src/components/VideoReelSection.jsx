@@ -5,17 +5,8 @@ import { Tilt3D } from './Motion3D'
 
 const BEAUTY_FILMS = [
   {
-    id: 'film-1',
-    number: '01',
-    tag: 'BRIDAL FILM',
-    title: 'Nền Sứ Trong Veo',
-    subtitle: 'Ánh sáng thực tế • Không filter',
-    src: '/videos/reel-1.mp4',
-    poster: '/images/hero-bride.jpg',
-  },
-  {
     id: 'film-2',
-    number: '02',
+    number: '01',
     tag: 'BEAUTY REEL',
     title: 'Vẻ Đẹp Ngọt Ngào',
     subtitle: 'Tỉ mỉ từng sợi mi & sắc môi',
@@ -24,10 +15,10 @@ const BEAUTY_FILMS = [
   },
   {
     id: 'film-3',
-    number: '03',
+    number: '02',
     tag: 'BEHIND THE GLOW',
     title: 'Khoảnh Khắc Tỏa Sáng',
-    subtitle: 'Chuyển động thực tế sau hoàn thiện',
+    subtitle: 'Biến hình thực tế trước & sau makeup',
     src: '/videos/reel-3.mp4',
     poster: '/images/service-orchid-braid.jpg',
   },
@@ -149,8 +140,8 @@ export default function VideoReelSection() {
           </div>
         </Reveal>
 
-        {/* 3 Vertical 9:16 Luxury Film Cards */}
-        <div className="mx-auto mt-14 grid max-w-5xl gap-7 sm:grid-cols-3 lg:gap-9">
+        {/* 2 Vertical 9:16 Luxury Film Cards */}
+        <div className="mx-auto mt-14 grid max-w-3xl gap-8 sm:grid-cols-2 lg:gap-10">
           {BEAUTY_FILMS.map((film, idx) => (
             <FilmCard
               key={film.id}
